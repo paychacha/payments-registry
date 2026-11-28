@@ -1,0 +1,148 @@
+id: anyway
+name: Anyway
+website: https://anyway.sh
+roles: [mor]
+merchant_countries: [AE, AT, AU, BE, BG, BR, CA, CH, CI, CN, CY, CZ, DE, DK, EE, ES, FI, FR, GB,
+  GH, GI, GR, HK, HR, HU, ID, IE, IN, IT, JP, KE, LI, LT, LU, LV, MT, MX, MY, NG, NL, "NO", NZ,
+  PL, PT, RO, SE, SG, SI, SK, TH, US, ZA]
+merchant_countries_source: https://docs.anyway.sh/mor/payment-methods.md
+coverage:
+  - method: ach-direct-debit
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: amex
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: apple-pay
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: australian-becs-direct-debit
+    countries: [AU]
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: bank-transfer
+    currencies: [EUR, GBP, JPY, MXN, USD]
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: cartes-bancaires
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: cash-app-pay
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: diners-club
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: discover
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: eftpos
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: google-pay
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: instant-bank-payments
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: jcb
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: kakao-pay
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: klarna
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: korean-cards
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: link
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: mastercard
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: naver-pay
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: new-zealand-becs-direct-debit
+    countries: [NZ]
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: payco
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: paynow
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: paypal
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: paypay
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: payto
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: pix
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: pre-authorized-debits
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: promptpay
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: samsung-pay
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: sepa-direct-debit
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: unionpay
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: upi
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: usdc
+    source: https://docs.anyway.sh/mor/account-review.md
+    source_type: provider_docs
+    checked: 2026-11-28
+  - method: visa
+    source: https://docs.anyway.sh/mor/payment-methods.md
+    source_type: provider_docs
+    checked: 2026-11-28
