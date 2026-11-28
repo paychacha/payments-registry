@@ -15,12 +15,13 @@
     "name": {
       "description": "The name the brand goes by in English or internationally.",
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "maxLength": 80
     },
     "aliases": {
       "description": "Other spellings, local-language names, and the names providers list this method under.",
       "type": "array",
-      "items": { "type": "string", "minLength": 1 },
+      "items": { "type": "string", "minLength": 1, "maxLength": 80 },
       "minItems": 1,
       "uniqueItems": true
     },
@@ -60,7 +61,8 @@
     "website": {
       "description": "The brand's own site.",
       "type": "string",
-      "pattern": "^https://[^\\s]+$"
+      "maxLength": 300,
+      "pattern": "^https://[A-Za-z0-9.-]+(:[0-9]+)?(/[^\\s\"'<>\\\\`{}|^]*)?$"
     }
   },
   "not": { "required": ["global", "countries"] }

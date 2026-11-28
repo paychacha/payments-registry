@@ -33,6 +33,7 @@ As of 2026-11-28 it holds:
 ```
 data/methods/<id>.yaml     one payment method per file
 data/providers/<id>.yaml   one provider per file, with the methods it supports
+data/moved.yaml            ids that were merged or removed, and what they became
 schema/                    JSON Schemas for both
 GLOSSARY.md                PSP, acquirer, gateway, PayFac, MoR, aggregator, APM, ISV
 ```
@@ -123,6 +124,21 @@ The data is free to use, including commercially, under [CC BY 4.0](LICENSE). Cre
 > Source: [Payments Registry](https://paychacha.com/payment-methods), paychacha.com
 
 paychacha.com has a page for each of 37 countries, for example [paychacha.com/payment-methods/japan](https://paychacha.com/payment-methods/japan), and for more than 100 widely supported methods, for example [paychacha.com/payment-methods/pix](https://paychacha.com/payment-methods/pix).
+
+### In a program
+
+The whole registry is also published as one JSON file, rebuilt after each change to the data:
+
+```
+https://raw.githubusercontent.com/paychacha/payments-registry/dist/registry.json
+```
+
+Its fields are the ones above, described at the top of [`scripts/build.py`](scripts/build.py). If your program depends on it:
+
+- **Use a fixed version.** Fetch one commit of the [`dist` branch](https://github.com/paychacha/payments-registry/tree/dist) (`.../payments-registry/<commit>/registry.json`) and check the file's SHA-256, so that the data changes when you decide it does.
+- **Treat every value as untrusted text.** Anyone can propose a change here. The check rejects markup and invisible characters in names, and anything but a plain https address in links, but escape what you print all the same.
+- **Ids are permanent.** A method or provider that is merged or removed is listed under `moved` with the id it became, and its id is never used again.
+- **Check `schema_version`.** It changes when a field is removed or changes meaning, or when a new `type`, role or `source_type` appears. New fields can appear without a change.
 
 The scripts in `scripts/` are under the [MIT licence](scripts/LICENSE). Brand and company names belong to their owners and appear here only to identify them.
 

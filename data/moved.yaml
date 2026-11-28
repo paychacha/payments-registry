@@ -1,0 +1,9 @@
+# Ids that have left the registry. An id is permanent: other sites build page addresses on it.
+# When a method or provider is merged into another one, or removed, record it here and never use
+# the id again.
+#
+#   methods:
+#     old-id: new-id    # merged into, or renamed to, new-id
+#     gone-id: null     # removed, with nothing in its place
+methods: {}
+providers: {}

@@ -34,6 +34,7 @@ Say in the pull request that you work for the provider. We may ask you to confir
 Add `data/methods/<id>.yaml`, or edit the existing file.
 
 - The `id` is a lowercase slug of the name: `touch-n-go`, `mb-way`.
+- **An `id` is permanent.** Other sites build page addresses on it. To correct a name, change `name` and leave the `id`. If two methods turn out to be one, or a method has to go, delete the file and add a line to [`data/moved.yaml`](data/moved.yaml): `old-id: new-id`, or `old-id: null` when nothing replaces it. The same goes for a provider's `id`.
 - A method is what the payer holds. One wallet reached through several flows is one method; two wallets that share a name are two (`line-pay` in Japan, `rabbit-line-pay` in Thailand).
 - Name the payment product, not the institution behind it, where the two differ: K PLUS, not Kasikorn Bank. Put the other name in `aliases`.
 - `countries` are where the payers are, not where merchants can accept it.
@@ -45,6 +46,8 @@ Add `data/methods/<id>.yaml`, or edit the existing file.
 - **Write Norway as `"NO"`, in quotes.** A bare `NO` means "false" in YAML.
 - Keep coverage entries in order of `method`, one entry per method.
 - `checked` is the day you last opened the source, as `YYYY-MM-DD`.
+- Names and aliases are plain text with single spaces: no `<` or `>`, and no invisible characters (they can come along when a name is pasted from a web page).
+- Links are plain `https://` addresses. Write a quote mark in an address as `%27` and a space as `%20`.
 
 ## Opening a pull request
 

@@ -33,6 +33,7 @@
 ```
 data/methods/<id>.yaml     每个支付方式一个文件
 data/providers/<id>.yaml   每家服务商一个文件，含它支持的支付方式
+data/moved.yaml            被合并或移除的 id，以及它们变成了什么
 schema/                    两类文件的 JSON Schema
 GLOSSARY.zh-CN.md          PSP、收单机构、网关、PayFac、MoR、聚合服务商、APM、ISV
 ```
@@ -123,6 +124,21 @@ coverage:
 > 来源：[Payments Registry](https://paychacha.com/zh/payment-methods)，paychacha.com
 
 paychacha.com 上有 37 个国家各自的页面，例如 [paychacha.com/zh/payment-methods/japan](https://paychacha.com/zh/payment-methods/japan)，以及 100 多个支持较广的支付方式各自的页面，例如 [paychacha.com/zh/payment-methods/pix](https://paychacha.com/zh/payment-methods/pix)。
+
+### 在程序里使用
+
+整个登记册还会发布成一个 JSON 文件，数据每次变动后重新生成：
+
+```
+https://raw.githubusercontent.com/paychacha/payments-registry/dist/registry.json
+```
+
+字段就是上面那些，说明在 [`scripts/build.py`](scripts/build.py) 的开头。如果你的程序依赖它：
+
+- **用固定版本。** 取 [`dist` 分支](https://github.com/paychacha/payments-registry/tree/dist)的某一个提交（`.../payments-registry/<提交>/registry.json`），并核对文件的 SHA-256。这样数据只在你决定升级时才变。
+- **把每个值都当作不可信的文本。** 任何人都可以向这里提交修改。检查会拒绝名称里的标记和不可见字符，链接只接受普通的 https 地址，但输出时仍然要转义。
+- **id 永久不变。** 被合并或移除的支付方式、服务商会列在 `moved` 里，写明它变成了哪个 id；旧 id 不会再被使用。
+- **检查 `schema_version`。** 字段被删除或含义改变，或者出现新的 `type`、角色、`source_type` 时，它会变。新增字段时不变。
 
 `scripts/` 下的脚本按 [MIT 许可](scripts/LICENSE)开放。品牌和公司名称归各自权利人所有，这里只为指明它们而使用。
 
