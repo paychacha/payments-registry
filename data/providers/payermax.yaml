@@ -652,12 +652,6 @@ coverage:
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
     checked: 2026-11-28
-  - method: uzum-bank
-    countries: [UZ]
-    currencies: [UZS]
-    source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
-    source_type: provider_docs
-    checked: 2026-11-24
   - method: vietqr
     countries: [VN]
     currencies: [VND]

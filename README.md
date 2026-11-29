@@ -26,7 +26,7 @@ As of 2026-11-28 it holds:
 
 - **715 payment methods** used by payers in 153 countries and territories: Alipay, iDEAL, Pix, Visa and the long tail of local wallets, banks and cash networks.
 - **49 providers**: payment service providers, acquirers, gateways, payment facilitators, merchants of record and aggregators.
-- **1,265 coverage entries** for the 9 providers whose public method lists have been read so far. Each says that a provider supports a method, where, and links to the public page that shows it.
+- **1,264 coverage entries** for the 9 providers whose public method lists have been read so far. Each says that a provider supports a method, where, and links to the public page that shows it.
 
 ## Payment methods by region
 
