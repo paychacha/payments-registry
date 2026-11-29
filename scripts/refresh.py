@@ -259,7 +259,7 @@ def main():
 
         seen = {row["id"] for row in rows}
         by_rule = collections.Counter(row["reason"] for row in excluded if row["provider"] == provider)
-        by_hand = sum(1 for key, value in table.items() if isinstance(value, dict) and key in seen)
+        by_hand = sum(1 for key, value in table.items() if isinstance(value, dict) and "exclude" in value and key in seen)
         stale = sorted(key for key in table if key not in seen and not any(row["provider"] == provider and row["id"] == key for row in excluded))
 
         report.append(f"\n{current[provider]['name']}: {len(rows)} entries on its pages, {len(new)} methods"
