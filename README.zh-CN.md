@@ -28,6 +28,16 @@
 - **49 家服务商**：支付服务商、收单机构、支付网关、支付促成商、登记商户和聚合服务商。
 - **1265 条覆盖关系**，来自已读过公开支付方式清单的 9 家服务商。每一条说明某家服务商支持某个支付方式、在哪些国家支持，并附上能证明这一点的公开页面链接。
 
+## 各地区的支付方式
+
+<p align="center">
+  <a href="https://paychacha.com/zh/payment-methods"><img src="https://raw.githubusercontent.com/paychacha/.github/main/assets/payment-map-zh.png" alt="全球支付方式地图：12 个地区的 116 个支付方式，按类型着色" width="100%"></a>
+</p>
+
+这张图由这里的数据生成：每个地区最多 14 个支付方式，取登记册里支持它的服务商最多的那些，且至少有两家支持。一个支付方式归入它的付款人国家最集中的地区。图由[脚本](https://github.com/paychacha/.github/tree/main/tools/payment-map)在 2026-11-28 生成，只展示了数据的一小部分；下面的文件里有全部 715 个支付方式。
+
+各 logo 和品牌名称归其权利人所有，仅用于指明支付方式。它们不属于开放数据（不适用 CC BY 4.0），使用它们不表示任何关联或认可。权利人如希望移除，请联系 hello@paychacha.com 或提 issue。
+
 ## 里面有什么
 
 ```
