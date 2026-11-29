@@ -1,0 +1,127 @@
+# Which payment method each entry on PayerMax's pages is.
+#
+#   <entry id>: <id of a file in data/methods/>
+#   <entry id>: {exclude: <reason>, note: <why>}    an entry the registry leaves out
+#   <entry id>: {method: <id>, countries: {SZ: CH}, note: <how it is known>}
+#                                                 the page states a payer country wrongly
+#
+# The entry id is the one scripts/fetch.py gives the entry (see the provider's parser there).
+# scripts/refresh.py reads this file. An entry with no line here is new: refresh reports it and
+# leaves it out until a person adds its line.
+# Reasons to exclude: in_person_only, payout_only, discontinued, bundle (a provider's package of
+# several methods that are listed on their own).
+7-eleven: 7-eleven
+abitab: abitab
+alipayhk: alipay-hk
+amex: amex
+applepay: apple-pay
+aupay: au-pay
+ayudhya: krungsri
+bancontact: bancontact
+bangkok: bualuang-mbanking
+banktransfer: bank-transfer
+bb: banco-do-brasil
+bca: bca
+benefit: benefit
+bitcash: bitcash
+bnb: banco-nacional-de-bolivia
+boleto: boleto
+bradesco: bradesco
+caixa: caixa
+cardpay: indonesian-cards
+cebuana: cebuana-lhuillier
+cultureland: culture-land
+dailyyamazaki: daily-yamazaki
+dana: dana
+davivienda: davivienda
+dinersclub: diners-club
+discover: discover
+domesticcard: korean-cards
+dpayment: d-barai
+ecpay: ecpay
+efecty: efecty
+eggmoney: egg-money
+elo: elo
+familymart: familymart
+fawry: fawry
+fetnet: fetnet
+fps: fps
+fpx: fpx
+gash: gash
+gcash: gcash
+googlepay: google-pay
+gpay: gpay
+grabpay: grabpay
+hilife: hi-life
+hipercard: hipercard
+humocard: humo
+itau: itau
+jcb: jcb
+jkopay: jkopay
+kakaopay: kakao-pay
+kasikorn: k-plus
+knet: knet
+krungthai: krungthai-next
+lawson: lawson
+linepay: rabbit-line-pay
+m-lhuillier: m-lhuillier
+mada: mada
+makebykbank: make-by-kbank
+mastercard: mastercard
+mercadopago: mercado-pago
+merpay: merpay
+ministop: ministop
+naps: naps
+naverpay: naver-pay
+nequi: nequi
+netbanking: philippines-online-banking
+netcash: net-cash
+okmart: ok-mart
+openbanking: open-banking
+ovo: ovo
+oxxo: oxxo
+pagoefectivo: pagoefectivo
+paotangpay: paotang-pay
+payco: payco
+payeasy: pay-easy
+paymaya: maya
+paynow: paynow
+paypal: paypal
+paypay: paypay
+pix: pix
+promptpay: promptpay
+pse: pse
+qris: qris
+qrph: qr-ph
+rakutenpay: rakuten-pay
+rapipago: rapipago
+rdpawnshop: rd-pawnshop
+redpagos: redpagos
+samsungpay: samsung-pay
+santander: santander-brazil
+scb-th: scb-easy
+seicomart: seicomart
+servipag: servipag
+shopeepay: shopeepay
+smartpix: pix
+smbill: sm-bills-payment
+spei: spei
+ssgpay: ssg-pay
+stcpay: stc-pay
+taiwanmobile: taiwan-mobile
+tmoney: t-money
+tng: touch-n-go
+toss: toss-pay
+troy: troy
+truemoney: truemoney
+uzcard: uzcard
+uzumbank: uzum-bank
+vietqr: vietqr
+visa: visa
+vodafone: vodafone-cash
+wallet: mobile-wallets-egypt
+webmoney: webmoney
+webpay: webpay
+wechatpayhk: wechat-pay-hk
+yushanbank: e-sun-bank
+yushanepayment: e-sun-bank

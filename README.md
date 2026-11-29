@@ -166,3 +166,14 @@ python3 scripts/validate.py
 ## Where the first data came from
 
 paychacha.com read the public payment method lists of eight providers on 2026-11-24 (Stripe, Adyen, Airwallex, Antom, dLocal, Nuvei, PayerMax and KyrenPay), merged the 1,314 entries into one record per brand, and left out what cannot serve online payments. `scripts/import_paychacha.py` turned that data into the files here; its opening comment says how each field was derived.
+
+## How those eight providers are kept up to date
+
+A maintainer runs `python3 scripts/refresh.py` by hand. It reads the eight providers' public pages again ([`scripts/fetch.py`](scripts/fetch.py), one parser per provider), works out which method each entry is from [`scripts/fetch-map/`](scripts/fetch-map/README.md), and rewrites those providers' `coverage`, with the day as `checked`.
+
+- It changes nothing else. A method's name, type and countries are a person's decision.
+- An entry it has not seen before is reported and left out until a person says which method it is. An entry that has left a provider's pages is reported and kept until a person removes it.
+- Entries a provider wrote itself (`source_type: self_reported`) are never overwritten.
+- The result goes in as a pull request like any other change. No workflow runs it.
+
+Other providers have no parser: their coverage is added by hand or by the providers themselves.

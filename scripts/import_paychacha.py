@@ -4,9 +4,10 @@
     python3 scripts/import_paychacha.py --source ../paychacha-website
     python3 scripts/import_paychacha.py --source ../paychacha-website --force   # overwrite data/
 
-Python 3.9+, no packages. Run once to create the registry's first data; after that the YAML files
-are edited by hand and through pull requests, and running this again with --force would discard
-those edits.
+Python 3.9+, no packages. It was run once, on 2026-11-24, to create the registry's first data.
+Since then the YAML files are edited by hand and through pull requests, and the eight providers'
+coverage is kept up to date by refresh.py, which uses the helpers below; running this again with
+--force would discard every edit. It stays as the record of how each field was first derived.
 
 It reads <source>/data/payment-methods/: catalog.json (one entry per brand) and the eight
 <provider>.json files (each provider's own list). It writes:

@@ -1,0 +1,135 @@
+# Which payment method each entry on Stripe's pages is.
+#
+#   <entry id>: <id of a file in data/methods/>
+#   <entry id>: {exclude: <reason>, note: <why>}    an entry the registry leaves out
+#   <entry id>: {method: <id>, countries: {SZ: CH}, note: <how it is known>}
+#                                                 the page states a payer country wrongly
+#
+# The entry id is the one scripts/fetch.py gives the entry (see the provider's parser there).
+# scripts/refresh.py reads this file. An entry with no line here is new: refresh reports it and
+# leaves it out until a person adds its line.
+# Reasons to exclude: in_person_only, payout_only, discontinued, bundle (a provider's package of
+# several methods that are listed on their own).
+ach-direct-debit: ach-direct-debit
+affirm: affirm
+afterpay-clearpay: afterpay-clearpay
+alipay: alipay
+alma: alma
+amazon-pay: amazon-pay
+american-express: amex
+aplazame: aplazame
+apple-pay: apple-pay
+atone: atone
+au-au-carrier-payments: au-carrier-billing
+au-pay: au-pay
+australian-becs-direct-debit: australian-becs-direct-debit
+azupay: azupay
+bacs-direct-debit: bacs-direct-debit
+bancontact: bancontact
+bank-pay: bank-pay
+bank-transfers-furikomi: japan-bank-transfer
+benefit: benefit
+billie: billie
+bitcash: bitcash
+bizum: bizum
+blik: blik
+boleto: boleto
+cartes-bancaires: cartes-bancaires
+cash-app-pay: cash-app-pay
+china-unionpay: unionpay
+d-barai: d-barai
+dapp: dapp
+diners-club: diners-club
+discover: discover
+divido: divido
+eftpos-australia: eftpos
+eps: eps
+famipay: famipay
+fawry: fawry
+fonix: fonix
+fpx: fpx
+gcash: gcash
+google-pay: google-pay
+grab-paylater: grab-paylater
+grabpay: grabpay
+ideal: ideal
+instant-bank-payments: instant-bank-payments
+interac: interac
+iwocapay: iwocapay
+jcb: jcb
+jcbi: jcb
+kakao: kakao-pay
+kbc: kbc
+klarna: klarna
+konbini: konbini
+korean-cards: korean-cards
+kriya: kriya
+line-pay: line-pay
+link: link
+mastercard: mastercard
+mb-way: mb-way
+merpay: merpay
+meses-sin-intereses: meses-sin-intereses
+mexico-bank-transfers-spei: spei
+mobilepay: mobilepay
+momo: momo
+mondu: mondu
+multibanco: multibanco
+naver-pay: naver-pay
+net-cash: net-cash
+new-zealand-becs-direct-debit: new-zealand-becs-direct-debit
+nexi-pay: nexi-pay
+nigerian-bank-transfers: nigerian-bank-transfers
+nigerian-cards: nigerian-cards
+octopus: octopus
+oney: oney
+oxxo: oxxo
+paidy: paidy
+pay-by-bank: pay-by-bank
+payco: payco
+payconiq: payconiq
+payeasy: pay-easy
+payment-on-invoice: payment-on-invoice
+paynow: paynow
+paypal: paypal
+paypay: paypay
+paypo: paypo
+paysafecard: paysafecard
+payto: payto
+picpay: picpay
+pix: pix
+planpay: planpay
+postepay: postepay
+postfinance: postfinance
+pre-authorized-debits: pre-authorized-debits
+promptpay: promptpay
+przelewy24: przelewy24
+rakuten-pay: rakuten-pay
+revolut-pay: revolut-pay
+samsung-pay: samsung-pay
+satispay: satispay
+scalapay: scalapay
+sepa-bank-transfers: sepa-bank-transfers
+sepa-direct-debit: sepa-direct-debit
+sequra: sequra
+sezzle: sezzle
+sofinco: sofinco
+softbank-carrier-payments: softbank-carrier-billing
+stablecoins: usdc  # Stripe's stablecoin payments are in USDC
+sunbit: sunbit
+swish: swish
+tabby: tabby
+toss-pay: toss-pay
+touchn-go: touch-n-go
+truelayer: truelayer
+twint: twint
+uk-bank-transfers: uk-bank-transfers
+upi: upi
+usd-bank-transfers: usd-bank-transfers
+visa: visa
+walley: walley
+webmoney: webmoney
+wechat-pay: wechat-pay
+wero: wero
+younitedpay: younitedpay
+zip: zip

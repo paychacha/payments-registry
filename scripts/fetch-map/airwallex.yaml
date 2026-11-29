@@ -1,0 +1,111 @@
+# Which payment method each entry on Airwallex's pages is.
+#
+#   <entry id>: <id of a file in data/methods/>
+#   <entry id>: {exclude: <reason>, note: <why>}    an entry the registry leaves out
+#   <entry id>: {method: <id>, countries: {SZ: CH}, note: <how it is known>}
+#                                                 the page states a payer country wrongly
+#
+# The entry id is the one scripts/fetch.py gives the entry (see the provider's parser there).
+# scripts/refresh.py reads this file. An entry with no line here is new: refresh reports it and
+# leaves it out until a person adds its line.
+# Reasons to exclude: in_person_only, payout_only, discontinued, bundle (a provider's package of
+# several methods that are listed on their own).
+7-eleven-malaysia: 7-eleven
+ach-direct-debit: ach-direct-debit
+affirm: affirm
+afterpay-clearpay: afterpay-clearpay
+airi: airi
+airwallex-pay: airwallex-pay
+alipay: alipay
+alipayhk: alipay-hk
+american-express: amex
+apple-pay: apple-pay
+atome: atome
+bacs-direct-debit: bacs-direct-debit
+bancontact: bancontact
+bank-transfer: bank-transfer
+bizum: bizum
+blik: blik
+boost: boost
+cartes-bancaires: cartes-bancaires
+cash-app-pay: cash-app-pay
+dana: dana
+diners-club: diners-club
+discover: discover
+doku-wallet: doku-wallet
+dragonpay: dragonpay
+duitnow: duitnow
+e-sun-tw-atm-and-internet-banking: e-sun-bank
+eft-pre-authorized-debit: pre-authorized-debits
+eps: eps
+estonian-banks: estonian-banks
+fps: fps
+fpx: fpx
+gcash: gcash
+google-pay: google-pay
+gopay: gopay
+grabpay: grabpay
+ideal: ideal
+indonesian-bank-transfer: indonesia-virtual-account
+indonesian-convenience-stores: indonesian-convenience-stores
+jcb: jcb
+jenius-pay: jenius-pay
+jkopay: jkopay
+kakao-pay: kakao-pay
+klarna: klarna
+konbini: konbini
+korea-local-cards: korean-cards
+latvian-banks: latvian-banks
+laybuy-by-klarna: laybuy-by-klarna
+linkaja: linkaja
+lithuanian-banks: lithuanian-banks
+mastercard: mastercard
+maxima: maxima
+mb-way: mb-way
+multibanco: multibanco
+mybank: mybank
+narvesen: narvesen
+naver-pay: naver-pay
+octopus: octopus
+ovo: ovo
+pay-by-bank-app-pbba: pay-by-bank-app-pbba
+pay-easy: pay-easy
+payco: payco
+payme: payme
+paynow: paynow
+paypal: paypal
+paysafecard: paysafecard
+paysafecash: paysafecash
+paysera: paysera
+payto: payto
+perlas-terminals: perlas-terminals
+philippines-online-banking: philippines-online-banking
+pix: pix
+promptpay: promptpay
+przelewy24-p24: przelewy24
+rabbit-line-pay: rabbit-line-pay
+samsung-pay: samsung-pay
+satispay: satispay
+scalapay: scalapay
+sepa-direct-debit: sepa-direct-debit
+shopeepay: shopeepay
+skrill: skrill
+spaylater: spaylater
+spei: spei
+swish: swish
+tabby: tabby
+taiwan-convenience-stores: taiwan-convenience-stores
+tesco-lotus: tesco-lotus
+thailand-online-banking: thailand-online-banking
+toss-pay: toss-pay
+touch-n-go: touch-n-go
+truemoney: truemoney
+trustly: trustly
+twint: twint
+unionpay: unionpay
+upi: upi
+venmo: venmo
+visa: visa
+wechat-pay: wechat-pay
+wero: wero
+zip: zip

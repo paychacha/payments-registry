@@ -1,0 +1,35 @@
+# Which payment method each entry on KyrenPay's pages is.
+#
+#   <entry id>: <id of a file in data/methods/>
+#   <entry id>: {exclude: <reason>, note: <why>}    an entry the registry leaves out
+#   <entry id>: {method: <id>, countries: {SZ: CH}, note: <how it is known>}
+#                                                 the page states a payer country wrongly
+#
+# The entry id is the one scripts/fetch.py gives the entry (see the provider's parser there).
+# scripts/refresh.py reads this file. An entry with no line here is new: refresh reports it and
+# leaves it out until a person adds its line.
+# Reasons to exclude: in_person_only, payout_only, discontinued, bundle (a provider's package of
+# several methods that are listed on their own).
+alipay: alipay
+alipay-hk: alipay-hk
+apple-pay: apple-pay
+boost: boost
+crypto-wallet-pay: crypto-wallet-pay
+dana: dana
+indonesia-va: indonesia-virtual-account
+jkopay: jkopay
+kredivo: kredivo
+mir: mir
+ovo: ovo
+payco: payco
+paynow: paynow
+samsung-pay: samsung-pay
+sberpay: sberpay
+sbp: sbp
+shopeepay: shopeepay
+stablecoin-transfer: usdt  # "USDT Direct"
+t-pay: t-pay
+toss-pay: toss-pay
+touch-n-go-ewallet: touch-n-go
+wechat-pay: wechat-pay
+yoomoney: yoomoney

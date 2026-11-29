@@ -18,7 +18,9 @@ Beyond schema/method.schema.json and schema/provider.schema.json it checks that:
   - data/moved.yaml maps ids that have left to an id that exists, or to nothing, and no id in it is
     in use again;
   - with --previous (a registry.json built earlier, see build.py): every id in that file is still
-    here or is in data/moved.yaml. The pull request check compares with the published file.
+    here or is in data/moved.yaml. The pull request check compares with the published file;
+  - scripts/fetch-map/<provider>.yaml (read by refresh.py) names a provider that exists and, on
+    each line, a method that exists, so a method that is merged or removed takes its lines along.
 """
 import argparse
 import collections
@@ -186,6 +188,32 @@ def compare(previous, current, moved):
             problem(path, f"{kind}: the entry for {id_} was deleted; entries here are kept for good")
 
 
+def check_maps(methods, providers):
+    """scripts/fetch-map/: which method each entry on a provider's pages is."""
+    for path in sorted(glob.glob(os.path.join(ROOT, "scripts", "fetch-map", "*.yaml"))):
+        provider = os.path.basename(path)[: -len(".yaml")]
+        if provider not in providers:
+            problem(path, f"there is no data/providers/{provider}.yaml")
+        try:
+            with open(path, encoding="utf8") as f:
+                table = yaml.load(f, Loader=Loader) or {}
+        except yaml.YAMLError as error:
+            problem(path, f"not valid YAML: {' '.join(str(error).split())}")
+            continue
+        if not isinstance(table, dict):
+            problem(path, "expected lines of the form `entry-id: method-id`")
+            continue
+        for key, value in table.items():
+            target = value.get("method") if isinstance(value, dict) and "method" in value else value
+            if isinstance(value, dict) and "exclude" in value:
+                if not isinstance(value.get("note"), str) or not value["note"].strip():
+                    problem(path, f"{key}: an excluded entry needs a `note` that says why")
+            elif not isinstance(target, str):
+                problem(path, f"{key}: expected a method id, {{exclude: ..., note: ...}} or {{method: ..., countries: ..., note: ...}}")
+            elif target not in methods:
+                problem(path, f"{key}: there is no data/methods/{target}.yaml; point the line at the method it became")
+
+
 def check(previous=None):
     """Run every check. Returns the methods and providers by id, the number of coverage entries and
     the moved ids; what is wrong is in `problems`."""
@@ -239,6 +267,7 @@ def check(previous=None):
                 except ValueError:
                     problem(path, f"{where}: checked {row['checked']} is not a date")
 
+    check_maps(methods, providers)
     current = {"methods": methods, "providers": providers}
     moved = load_moved(current)
     if previous:
