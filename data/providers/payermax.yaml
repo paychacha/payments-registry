@@ -8,25 +8,25 @@ coverage:
     currencies: [JPY, PHP, TWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: abitab
     countries: [UY]
     currencies: [UYU]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: alipay-hk
     countries: [HK]
     currencies: [HKD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: amex
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: apple-pay
     global: true
     currencies: [AED, ARS, AUD, AZN, BDT, BHD, BOB, BRL, CAD, CHF, CLP, COP, CZK, DKK, DZD, EGP,
@@ -34,115 +34,115 @@ coverage:
       OMR, PEN, PHP, PKR, PLN, PYG, QAR, RON, SAR, SGD, THB, TRY, TWD, USD, UYU, VND, ZAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: au-pay
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: banco-do-brasil
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: banco-nacional-de-bolivia
     countries: [BO]
     currencies: [BOB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bancontact
     countries: [BE]
     currencies: [EUR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bank-transfer
     countries: [AR, EG, KR, PE, PH, TR, TW, ZA]
     currencies: [EGP, KRW, PEN, PHP, TRY, TWD, USD, ZAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bca
     countries: [ID]
     currencies: [IDR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: benefit
     countries: [BH]
     currencies: [BHD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bitcash
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: boleto
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bradesco
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bualuang-mbanking
     countries: [TH]
     currencies: [THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: caixa
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: cebuana-lhuillier
     countries: [PH]
     currencies: [PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: culture-land
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: d-barai
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: daily-yamazaki
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: dana
     countries: [ID]
     currencies: [IDR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: davivienda
     countries: [CO]
     currencies: [COP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: diners-club
     global: true
     currencies: [AED, ARS, AUD, AZN, BDT, BHD, BOB, BRL, CAD, CHF, CLP, COP, CZK, DKK, DZD, EGP,
@@ -150,7 +150,7 @@ coverage:
       PEN, PHP, PKR, PLN, PYG, QAR, RON, SAR, SGD, THB, TRY, TWD, USD, UYU, VND, ZAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: discover
     global: true
     currencies: [AED, ARS, AUD, AZN, BDT, BHD, BOB, BRL, CAD, CHF, CLP, COP, CZK, DKK, DZD, EGP,
@@ -158,79 +158,79 @@ coverage:
       PEN, PHP, PKR, PLN, PYG, QAR, RON, SAR, SGD, THB, TRY, TWD, USD, UYU, VND, ZAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: e-sun-bank
     countries: [TW]
     currencies: [TWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: ecpay
     countries: [PH]
     currencies: [PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: efecty
     countries: [CO]
     currencies: [COP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: egg-money
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: elo
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: familymart
     countries: [JP, TW]
     currencies: [JPY, TWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: fawry
     countries: [EG]
     currencies: [EGP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: fetnet
     countries: [TW]
     currencies: [TWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: fps
     countries: [HK]
     currencies: [HKD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: fpx
     countries: [MY]
     currencies: [MYR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: gash
     countries: [TW]
     currencies: [TWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: gcash
     countries: [PH]
     currencies: [PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: google-pay
     global: true
     currencies: [AED, ARS, AUD, AZN, BDT, BHD, BOB, BRL, CAD, CHF, CLP, COP, CZK, DKK, DZD, EGP,
@@ -238,49 +238,49 @@ coverage:
       PEN, PHP, PKR, PLN, PYG, QAR, RON, SAR, SGD, THB, TWD, USD, UYU, VND, ZAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: gpay
     countries: [TR]
     currencies: [TRY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: grabpay
     countries: [MY, PH]
     currencies: [MYR, PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: hi-life
     countries: [TW]
     currencies: [TWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: hipercard
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: humo
     countries: [UZ]
     currencies: [UZS]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: indonesian-cards
     countries: [ID]
     currencies: [IDR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: itau
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: jcb
     global: true
     currencies: [AED, ARS, AUD, AZN, BDT, BHD, BOB, BRL, CAD, CHF, CLP, COP, CZK, DKK, DZD, EGP,
@@ -288,73 +288,73 @@ coverage:
       PEN, PHP, PKR, PLN, PYG, QAR, RON, SAR, SGD, THB, TRY, TWD, USD, UYU, VND, ZAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: jkopay
     countries: [TW]
     currencies: [TWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: k-plus
     countries: [TH]
     currencies: [THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: kakao-pay
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: knet
     countries: [KW]
     currencies: [KWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: korean-cards
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: krungsri
     countries: [TH]
     currencies: [THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: krungthai-next
     countries: [TH]
     currencies: [THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: lawson
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: m-lhuillier
     countries: [PH]
     currencies: [PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: mada
     countries: [SA]
     currencies: [SAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: make-by-kbank
     countries: [TH]
     currencies: [THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: mastercard
     global: true
     currencies: [AED, ARS, AUD, AZN, BDT, BHD, BOB, BRL, CAD, CHF, CLP, COP, CZK, DKK, DZD, EGP,
@@ -362,296 +362,296 @@ coverage:
       OMR, PEN, PHP, PKR, PLN, PYG, QAR, RON, SAR, SGD, THB, TRY, TWD, USD, UYU, VND, ZAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: maya
     countries: [PH]
     currencies: [PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: mercado-pago
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: merpay
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: ministop
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: mobile-wallets-egypt
     countries: [EG]
     currencies: [EGP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: naps
     countries: [QA]
     currencies: [QAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: naver-pay
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: nequi
     countries: [CO]
     currencies: [COP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: net-cash
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: ok-mart
     countries: [TW]
     currencies: [TWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: open-banking
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: ovo
     countries: [ID]
     currencies: [IDR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: oxxo
     countries: [MX]
     currencies: [MXN]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: pagoefectivo
     countries: [EC, PE]
     currencies: [PEN, USD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paotang-pay
     countries: [TH]
     currencies: [THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: pay-easy
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: payco
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paynow
     countries: [SG]
     currencies: [SGD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paypal
     global: true
     currencies: [AUD, CAD, CHF, CZK, DKK, EUR, GBP, HKD, ILS, JPY, MXN, NOK, NZD, PHP, SGD, THB,
       TWD, USD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paypay
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: philippines-online-banking
     countries: [PH]
     currencies: [PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: pix
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: promptpay
     countries: [TH]
     currencies: [THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: pse
     countries: [CO]
     currencies: [COP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: qr-ph
     countries: [PH]
     currencies: [PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: qris
     countries: [ID]
     currencies: [IDR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: rabbit-line-pay
     countries: [TH]
     currencies: [THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: rakuten-pay
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: rapipago
     countries: [AR]
     currencies: [USD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: rd-pawnshop
     countries: [PH]
     currencies: [PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: redpagos
     countries: [UY]
     currencies: [UYU]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: samsung-pay
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: santander-brazil
     countries: [BR]
     currencies: [BRL]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: scb-easy
     countries: [TH]
     currencies: [THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: seicomart
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: servipag
     countries: [CL]
     currencies: [CLP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: shopeepay
     countries: [ID, MY, SG, TH]
     currencies: [IDR, MYR, SGD, THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: sm-bills-payment
     countries: [PH]
     currencies: [PHP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: spei
     countries: [MX]
     currencies: [MXN]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: ssg-pay
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: stc-pay
     countries: [SA]
     currencies: [SAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: t-money
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: taiwan-mobile
     countries: [TW]
     currencies: [TWD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: toss-pay
     countries: [KR]
     currencies: [KRW]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: touch-n-go
     countries: [MY]
     currencies: [MYR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: troy
     countries: [TR]
     currencies: [TRY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: truemoney
     countries: [PH, TH]
     currencies: [PHP, THB]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: uzcard
     countries: [UZ]
     currencies: [UZS]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: uzum-bank
     countries: [UZ]
     currencies: [UZS]
@@ -663,7 +663,7 @@ coverage:
     currencies: [VND]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: visa
     global: true
     currencies: [AED, ARS, AUD, AZN, BDT, BHD, BOB, BRL, CAD, CHF, CLP, COP, CZK, DKK, DZD, EGP,
@@ -671,28 +671,28 @@ coverage:
       OMR, PEN, PHP, PKR, PLN, PYG, QAR, RON, SAR, SGD, THB, TRY, TWD, USD, UYU, VND, ZAR]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: vodafone-cash
     countries: [EG]
     currencies: [EGP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: webmoney
     countries: [JP]
     currencies: [JPY]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: webpay
     countries: [CL]
     currencies: [CLP]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: wechat-pay-hk
     countries: [HK]
     currencies: [HKD]
     source: https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
