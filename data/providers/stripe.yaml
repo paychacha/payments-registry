@@ -7,35 +7,35 @@ coverage:
     countries: [US]
     source: https://stripe.com/payments/ach-direct-debit
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: affirm
     countries: [CA, US]
     source: https://stripe.com/payments/affirm
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: afterpay-clearpay
     countries: [AU, NZ, US]
     source: https://stripe.com/payments/afterpay-clearpay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: alipay
     countries: [CN]
     currencies: [AUD, CAD, CNY, EUR, GBP, HKD, JPY, MYR, NZD, SGD, USD]
     source: https://docs.stripe.com/payments/alipay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: alma
     countries: [BE, ES, FR, IT, LU, NL]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/alma
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: amazon-pay
     countries: [US]
     currencies: [AUD, CHF, DKK, EUR, GBP, HKD, JPY, NOK, NZD, SEK, USD, ZAR]
     source: https://docs.stripe.com/payments/amazon-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: amex
     countries: [AE, AR, AT, AU, BE, BG, BR, CA, CH, CL, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GI,
       GR, HK, HR, HU, ID, IE, IL, IS, IT, JP, KR, LI, LT, LU, LV, MT, MX, MY, NL, "NO", NZ, PH,
@@ -49,104 +49,104 @@ coverage:
       TZS, UAH, UGX, USD, UZS, VND, VUV, WST, XAF, XCD, XOF, YER, ZAR, ZMW]
     source: https://docs.stripe.com/payments/cards
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: aplazame
     currencies: [EUR]
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: apple-pay
     source: https://stripe.com/payments/apple-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: atone
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: au-carrier-billing
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: au-pay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: australian-becs-direct-debit
     countries: [AU]
     currencies: [AUD]
     source: https://docs.stripe.com/payments/au-becs-debit
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: azupay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bacs-direct-debit
     countries: [GB]
     source: https://stripe.com/payments/bacs-debit
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bancontact
     countries: [BE]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/bancontact
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bank-pay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: benefit
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: billie
     countries: [AT, CH, DE, DK, ES, FI, FR, GB, IT, NL, "NO", SE]
     currencies: [CHF, DKK, EUR, GBP, NOK, SEK]
     source: https://docs.stripe.com/payments/billie
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bitcash
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: bizum
     countries: [ES]
     currencies: [EUR]
     source: https://stripe.com/payment-method/bizum
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: blik
     countries: [PL]
     currencies: [PLN]
     source: https://docs.stripe.com/payments/blik
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: boleto
     countries: [BR]
     currencies: [BRL]
     source: https://docs.stripe.com/payments/boleto
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: cartes-bancaires
     countries: [FR]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/cartes-bancaires
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: cash-app-pay
     countries: [US]
     source: https://stripe.com/payments/cash-app-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: d-barai
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: dapp
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: diners-club
     countries: [AE, AR, AT, AU, BE, BG, BR, CA, CH, CL, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GI,
       GR, HK, HR, HU, ID, IE, IL, IN, IS, IT, JP, KR, LI, LT, LU, LV, MT, MX, MY, NL, "NO", NZ,
@@ -162,7 +162,7 @@ coverage:
       ZMW]
     source: https://docs.stripe.com/payments/cards
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: discover
     countries: [AE, AR, AT, AU, BE, BG, BR, CA, CH, CL, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GI,
       GR, HK, HR, HU, ID, IE, IL, IN, IS, IT, JP, KR, LI, LT, LU, LV, MT, MX, MY, NL, "NO", NZ,
@@ -178,45 +178,45 @@ coverage:
       ZMW]
     source: https://docs.stripe.com/payments/cards
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: divido
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: eftpos
     countries: [AU]
     currencies: [AUD]
     source: https://docs.stripe.com/payments/eftpos-australia
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: eps
     countries: [AT]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/eps
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: famipay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: fawry
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: fonix
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: fpx
     countries: [MY]
     currencies: [MYR]
     source: https://docs.stripe.com/payments/fpx
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: gcash
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: google-pay
     countries: [AE, AR, AT, AU, BE, BG, BR, CA, CH, CL, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GI,
       GR, HK, HR, HU, ID, IE, IL, IN, IS, IT, JP, KR, LI, LT, LU, LV, MT, MX, MY, NL, "NO", NZ,
@@ -232,42 +232,42 @@ coverage:
       ZMW]
     source: https://docs.stripe.com/google-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: grab-paylater
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: grabpay
     countries: [MY, SG]
     currencies: [MYR, SGD]
     source: https://docs.stripe.com/payments/grabpay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: ideal
     countries: [NL]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/ideal
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: instant-bank-payments
     countries: [US]
     source: https://stripe.com/payments/us-bank-debits
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: interac
     countries: [CA]
     source: https://stripe.com/docs/terminal/payments/regional?integration-country=CA#interac-payments
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: iwocapay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: japan-bank-transfer
     countries: [JP]
     source: https://stripe.com/payments/jp-bank-transfers
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: jcb
     countries: [HK, ID, IN, JP, KR, PH, TH]
     currencies: [AED, AFN, ALL, AMD, AOA, ARS, AUD, AWG, AZN, BAM, BBD, BDT, BHD, BIF, BMD, BND,
@@ -280,49 +280,49 @@ coverage:
       TRY, TTD, TZS, UAH, UGX, USD, UYU, UZS, VND, VUV, WST, XAF, XCD, XOF, XPF, YER, ZAR, ZMW]
     source: https://docs.stripe.com/payments/cards
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: kakao-pay
     countries: [KR]
     currencies: [KRW]
     source: https://stripe.com/payment-method/korea
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: kbc
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: klarna
     countries: [CH, DE, GB, NL, SE, US]
     source: https://stripe.com/payments/klarna
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: konbini
     countries: [JP]
     currencies: [JPY]
     source: https://stripe.com/payments/konbini
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: korean-cards
     countries: [KR]
     currencies: [KRW]
     source: https://stripe.com/payment-method/korea
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: kriya
     countries: [GB]
     currencies: [GBP]
     source: https://stripe.com/payment-method/kriya
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: line-pay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: link
     countries: [US]
     source: https://stripe.com/payments/Link
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: mastercard
     countries: [AE, AR, AT, AU, BE, BG, BR, CA, CH, CL, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GI,
       GR, HK, HR, HU, ID, IE, IL, IN, IS, IT, JP, KR, LI, LT, LU, LV, MT, MX, MY, NL, "NO", NZ,
@@ -338,292 +338,292 @@ coverage:
       ZMW]
     source: https://docs.stripe.com/payments/cards
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: mb-way
     countries: [PT]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/mb-way
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: merpay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: meses-sin-intereses
     countries: [MX]
     currencies: [MXN]
     source: https://docs.stripe.com/payments/meses-sin-intereses/accept-a-payment
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: mobilepay
     countries: [DK, FI]
     currencies: [DKK, EUR, NOK, SEK]
     source: https://docs.stripe.com/payments/mobilepay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: momo
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: mondu
     countries: [AT, BE, BG, CY, CZ, DE, DK, EE, ES, FI, FR, GR, HR, HU, IE, IT, LT, LU, LV, MT,
       NL, PL, PT, RO, SE, SI, SK]
     currencies: [EUR]
     source: https://stripe.com/payment-method/mondu
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: multibanco
     countries: [PT]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/multibanco
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: naver-pay
     countries: [KR]
     source: https://stripe.com/payment-method/korea
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: net-cash
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: new-zealand-becs-direct-debit
     countries: [NZ]
     currencies: [NZD]
     source: https://docs.stripe.com/payments/nz-bank-account
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: nexi-pay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: nigerian-bank-transfers
     countries: [NG]
     currencies: [NGN]
     source: https://docs.stripe.com/payments/countries/nigeria
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: nigerian-cards
     countries: [NG]
     currencies: [NGN]
     source: https://docs.stripe.com/payments/countries/nigeria
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: octopus
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: oney
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: oxxo
     countries: [MX]
     currencies: [MXN]
     source: https://docs.stripe.com/payments/oxxo
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paidy
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: pay-by-bank
     countries: [FI, GB, IE]
     currencies: [EUR, GBP]
     source: https://stripe.com/payment-method/pay-by-bank
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: pay-easy
     currencies: [JPY]
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: payco
     countries: [KR]
     source: https://stripe.com/payment-method/korea
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: payconiq
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: payment-on-invoice
     countries: [DE]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/rechnung
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paynow
     countries: [SG]
     currencies: [SGD]
     source: https://docs.stripe.com/payments/paynow
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paypal
     countries: [AT, BE, BG, CH, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, IE, IT, LI, LT, LU,
       LV, MT, NL, "NO", PL, PT, RO, SE, SI, SK]
     currencies: [AUD, CAD, CHF, CZK, DKK, EUR, GBP, HKD, NOK, NZD, PLN, SEK, SGD, USD]
     source: https://docs.stripe.com/payments/paypal
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paypay
     countries: [JP]
     currencies: [JPY]
     source: https://docs.stripe.com/payments/paypay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paypo
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paysafecard
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: payto
     countries: [AU]
     currencies: [AUD]
     source: https://docs.stripe.com/payments/payto
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: picpay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: pix
     countries: [BR]
     currencies: [BRL]
     source: https://docs.stripe.com/payments/pix
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: planpay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: postepay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: postfinance
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: pre-authorized-debits
     countries: [CA]
     source: https://stripe.com/payments/canada-pads-debit
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: promptpay
     countries: [TH]
     currencies: [THB]
     source: https://docs.stripe.com/payments/promptpay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: przelewy24
     countries: [PL]
     currencies: [EUR, PLN]
     source: https://docs.stripe.com/payments/p24
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: rakuten-pay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: revolut-pay
     countries: [AT, BE, BG, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GR, HR, HU, IE, IT, LI, LT, LU,
       LV, MT, NL, "NO", PL, PT, RO, SE, SI, SK]
     currencies: [DKK, EUR, GBP, HUF, PLN, RON]
     source: https://docs.stripe.com/payments/revolut-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: samsung-pay
     countries: [KR]
     source: https://stripe.com/payment-method/korea
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: satispay
     countries: [IT]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/satispay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: scalapay
     countries: [ES, FR, IT, NL, PT]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/scalapay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: sepa-bank-transfers
     source: https://stripe.com/payments/europe-bank-transfers
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: sepa-direct-debit
     countries: [DE, ES, IT, NL]
     source: https://stripe.com/payments/sepa-direct-debit
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: sequra
     countries: [ES]
     currencies: [EUR]
     source: https://stripe.com/payment-method/sequra
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: sezzle
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: sofinco
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: softbank-carrier-billing
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: spei
     countries: [MX]
     source: https://stripe.com/payments/mx-bank-transfers
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: sunbit
     countries: [US]
     currencies: [USD]
     source: https://stripe.com/payment-method/sunbit
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: swish
     countries: [SE]
     currencies: [SEK]
     source: https://docs.stripe.com/payments/swish
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: tabby
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: toss-pay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: touch-n-go
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: truelayer
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: twint
     countries: [CH]
     currencies: [CHF]
     source: https://docs.stripe.com/payments/twint
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: uk-bank-transfers
     countries: [GB]
     source: https://stripe.com/gb/payments/europe-bank-transfers
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: unionpay
     countries: [AE, AR, AT, AU, BE, BG, BR, CA, CH, CL, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GI,
       GR, HK, HR, HU, ID, IE, IL, IN, IS, IT, JP, KR, LI, LT, LU, LV, MT, MX, MY, NL, "NO", NZ,
@@ -639,23 +639,23 @@ coverage:
       ZMW]
     source: https://docs.stripe.com/payments/cards
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: upi
     countries: [IN]
     currencies: [INR]
     source: https://docs.stripe.com/payments/upi
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: usd-bank-transfers
     countries: [US]
     currencies: [USD]
     source: https://docs.stripe.com/payments/bank-transfers
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: usdc
     source: https://docs.stripe.com/crypto/stablecoin-payments
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: visa
     countries: [AE, AR, AT, AU, BE, BG, BR, CA, CH, CL, CY, CZ, DE, DK, EE, ES, FI, FR, GB, GI,
       GR, HK, HR, HU, ID, IE, IL, IN, IS, IT, JP, KR, LI, LT, LU, LV, MT, MX, MY, NL, "NO", NZ,
@@ -671,34 +671,34 @@ coverage:
       ZMW]
     source: https://docs.stripe.com/payments/cards
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: walley
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: webmoney
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: wechat-pay
     countries: [CN]
     currencies: [AUD, CAD, CHF, CNY, DKK, EUR, GBP, HKD, JPY, NOK, SEK, SGD, USD]
     source: https://docs.stripe.com/payments/wechat-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: wero
     countries: [BE, DE, FR, LU]
     currencies: [EUR]
     source: https://docs.stripe.com/payments/wero
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: younitedpay
     source: https://stripe.com/docs/payments/payment-methods/custom-payment-methods
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: zip
     countries: [AU, US]
     currencies: [AUD, USD]
     source: https://docs.stripe.com/payments/zip
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28

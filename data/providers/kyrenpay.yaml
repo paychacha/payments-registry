@@ -7,114 +7,114 @@ coverage:
     countries: [CN]
     source: https://kyrenpay.com/#alipay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: alipay-hk
     countries: [HK]
     source: https://kyrenpay.com/#alipay-hk
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: apple-pay
     global: true
     source: https://kyrenpay.com/#apple-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: boost
     countries: [MY]
     source: https://kyrenpay.com/#boost
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: crypto-wallet-pay
     global: true
     source: https://kyrenpay.com/#crypto-wallet-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: dana
     countries: [ID]
     source: https://kyrenpay.com/#dana
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: indonesia-virtual-account
     countries: [ID]
     source: https://kyrenpay.com/#indonesia-va
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: jkopay
     countries: [TW]
     source: https://kyrenpay.com/#jkopay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: kredivo
     countries: [ID]
     source: https://kyrenpay.com/#kredivo
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: mir
     countries: [RU]
     source: https://kyrenpay.com/#mir
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: ovo
     countries: [ID]
     source: https://kyrenpay.com/#ovo
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: payco
     countries: [KR]
     source: https://kyrenpay.com/#payco
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: paynow
     countries: [SG]
     source: https://kyrenpay.com/#paynow
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: samsung-pay
     countries: [KR]
     source: https://kyrenpay.com/#samsung-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: sberpay
     countries: [RU]
     source: https://kyrenpay.com/#sberpay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: sbp
     countries: [RU]
     source: https://kyrenpay.com/#sbp
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: shopeepay
     countries: [ID]
     source: https://kyrenpay.com/#shopeepay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: t-pay
     countries: [RU]
     source: https://kyrenpay.com/#t-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: toss-pay
     countries: [KR]
     source: https://kyrenpay.com/#toss-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: touch-n-go
     countries: [MY]
     source: https://kyrenpay.com/#touch-n-go-ewallet
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: usdt
     global: true
     source: https://kyrenpay.com/#stablecoin-transfer
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: wechat-pay
     countries: [CN]
     source: https://kyrenpay.com/#wechat-pay
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
   - method: yoomoney
     countries: [RU]
     source: https://kyrenpay.com/#yoomoney
     source_type: provider_docs
-    checked: 2026-11-24
+    checked: 2026-11-28
