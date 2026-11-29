@@ -1,0 +1,120 @@
+# Which payment method each entry on Adyen's pages is.
+#
+#   <entry id>: <id of a file in data/methods/>
+#   <entry id>: {exclude: <reason>, note: <why>}    an entry the registry leaves out
+#   <entry id>: {method: <id>, countries: {SZ: CH}, note: <how it is known>}
+#                                                 the page states a payer country wrongly
+#
+# The entry id is the one scripts/fetch.py gives the entry (see the provider's parser there).
+# scripts/refresh.py reads this file. An entry with no line here is new: refresh reports it and
+# leaves it out until a person adds its line.
+# Reasons to exclude: in_person_only, payout_only, discontinued, bundle (a provider's package of
+# several methods that are listed on their own).
+7-eleven-malaysia: 7-eleven
+accel: accel
+ach-direct-debit: ach-direct-debit
+affirm: affirm
+afterpay-and-clearpay: afterpay-clearpay
+alipay: alipay
+alipay-plus: alipay-plus
+alipayhk: alipay-hk
+alma: alma
+american-express-amex: amex
+apple-pay: apple-pay
+atome: atome
+bacs-direct-debit: bacs-direct-debit
+bancontact: bancontact
+benefit: benefit
+billie: billie
+bizum: bizum
+blik: blik
+boleto: boleto
+boost-wallet: boost
+carnet: carnet
+cartes-bancaires: cartes-bancaires
+cash-app-pay: cash-app-pay
+convenience-stores-indonesia: indonesian-convenience-stores
+convenience-stores-philippines: convenience-stores-philippines
+dana: dana
+dankort: dankort
+diners: diners-club
+discover: discover
+doku-va: doku-va
+doku-wallet: doku-wallet
+duitnow: duitnow
+eft-pre-authorized-debit: pre-authorized-debits
+eftpos-australia: eftpos
+elo: elo
+eps: eps
+fawry: fawry
+gcash: gcash
+gift-cards: gift-cards
+girocard: {exclude: in_person_only, note: "German in-store debit card. Adyen's page lists no channel for it; this is a judgement, not something the page states."}
+google-pay: google-pay
+gopay: gopay
+grabpay: grabpay
+hipercard: hipercard
+ideal: ideal
+interac: interac
+jcb: jcb
+kakaopay: kakao-pay
+klarna: klarna
+konbini: konbini
+korean-cards: korean-cards
+maestro: maestro
+mastercard: mastercard
+mb-way: mb-way
+meal-vouchers: meal-vouchers
+mobile-network-operators: mobile-money
+mobilepay: mobilepay
+momo-digital-wallet: momo
+multibanco: multibanco
+nyce: nyce
+oney: oney
+online-banking-czech-republic: online-banking-czech-republic
+online-banking-finland: online-banking-finland
+online-banking-india: netbanking
+online-banking-malaysia: online-banking-malaysia
+online-banking-philippines: philippines-online-banking
+online-banking-poland: online-banking-poland
+online-banking-slovakia: online-banking-slovakia
+online-banking-thailand: thailand-online-banking
+open-banking-paybybank: pay-by-bank
+over-the-counter-atm-philippines: over-the-counter-atm-philippines
+oxxo: oxxo
+pay-by-bank-us: pay-by-bank-us
+pay-easy-atm: pay-easy
+pay-easy-online-banking: pay-easy
+payco: payco
+payme: payme
+paynow: paynow
+paypal: paypal
+paypay: paypay
+paypo: paypo
+paysafecard: paysafecard
+payshop: payshop
+pix: pix
+promptpay: promptpay
+pulse: pulse
+rakuten-pay: rakuten-pay
+ratepay: ratepay
+riverty: riverty
+rupay: rupay
+samsung-pay: samsung-pay
+scalapay: scalapay
+sepa-direct-debit: sepa-direct-debit
+star: star
+swish: swish
+touch-n-go-digital: touch-n-go
+trustly: trustly
+twint: twint
+unionpay: unionpay
+upi: upi
+v-pay: v-pay
+vipps: vipps
+visa: visa
+walley: walley
+wechat-pay: wechat-pay
+wero: wero
+yoomoney: yoomoney
+zip: zip

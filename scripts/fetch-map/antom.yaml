@@ -1,0 +1,134 @@
+# Which payment method each entry on Antom's pages is.
+#
+#   <entry id>: <id of a file in data/methods/>
+#   <entry id>: {exclude: <reason>, note: <why>}    an entry the registry leaves out
+#   <entry id>: {method: <id>, countries: {SZ: CH}, note: <how it is known>}
+#                                                 the page states a payer country wrongly
+#
+# The entry id is the one scripts/fetch.py gives the entry (see the provider's parser there).
+# scripts/refresh.py reads this file. An entry with no line here is new: refresh reports it and
+# leaves it out until a person adds its line.
+# Reasons to exclude: in_person_only, payout_only, discontinued, bundle (a provider's package of
+# several methods that are listed on their own).
+alipay: alipay
+alipayhk: alipay-hk
+american-express: amex
+apple-pay: apple-pay
+atm-bersama-prima-alto: atm-bersama-prima-alto
+atome: atome
+au: au-carrier-billing
+au-pay: au-pay
+bancomat-pay: bancomat-pay
+bancontact: bancontact
+bangkok-bank: bualuang-mbanking
+bank-of-ayudhya: krungsri
+bank-transfer-via-vietqr: vietqr
+bca: bca
+bettr: bettr
+billease: billease
+bizum: bizum
+blik: blik
+bni: bni
+boost: boost
+bpi: bpi
+brazil-local-card: brazilian-cards
+bsi: bsi
+card-installment: card-installment
+cartes-bancaires: cartes-bancaires
+chilean-cards: chilean-cards
+cimb-niaga-va: cimb-niaga
+dana: dana
+dbarai: d-barai
+diners: diners-club
+direct-carrier-billing: direct-carrier-billing
+discover: discover
+eps: eps
+express-bank-transfer: express-bank-transfer
+famipay: famipay
+fpx: fpx
+gcash: gcash
+google-pay: google-pay
+gopay: gopay
+government-savings-bank: mymo
+grabpay: grabpay
+grabpay-sg: grabpay
+guaranteed-ach: ach-direct-debit
+hipay: hipay-mongolia  # the Mongolian wallet, not the French HiPay
+ideal: ideal
+indian-cards: indian-cards
+iris: iris
+jcb: jcb
+jkopay: jkopay
+k-plus: k-plus
+kakao-pay: kakao-pay
+kbank: k-plus
+konbini: konbini
+konbini-7-eleven: 7-eleven
+korean-virtual-account: korean-virtual-account
+kredivo: kredivo
+krung-thai-bank: krungthai-next
+kueski-pay: kueski-pay
+line-pay: rabbit-line-pay  # Thailand's wallet is a product of its own
+linkaja: linkaja
+machbank: mach
+maestro: maestro
+mastercard: mastercard
+maya: maya
+maybank: maybank2u
+mb-way: mb-way
+mercado-pago: mercado-pago
+merpay: merpay
+mexican-cards: mexican-cards
+momo: momo
+mpay: mpay
+naver-pay: naver-pay
+net-banking: netbanking
+octopus: octopus
+ovo: ovo
+pagaleve: pagaleve
+paidy: paidy
+pay-by-bank: pay-by-bank
+pay-easy: pay-easy
+payme: payme
+paynow: paynow
+paypay: paypay
+paypo: paypo
+payu: payu
+permata: permata
+peruvian-cards: peruvian-cards
+picpay: picpay
+pix: pix
+pix-automatico: pix
+pix-via-open-finance: pix
+promptpay: promptpay
+przelewy24: przelewy24
+qris: qris
+qrph: qr-ph
+rakuten-pay: rakuten-pay
+samsung-pay: samsung-pay
+satispay: satispay
+scalapay: scalapay
+sequra: sequra
+shopback: shopback
+shopeepay: shopeepay
+siam-commerical-bank: scb-easy
+softbank: softbank-carrier-billing
+south-korean-cards: korean-cards
+swish: swish
+tabby: tabby
+tamara: tamara
+tinaba: tinaba
+toss-pay: toss-pay
+touch-n-go-ewallet: touch-n-go
+truemoney: truemoney
+trustly: trustly
+turkish-cards: turkish-cards
+twint: twint
+unionbank: unionbank
+unionpay: unionpay
+upi: upi
+viettel-money: viettel-money
+visa: visa
+wechat-pay: wechat-pay
+wero: wero
+zalopay: zalopay

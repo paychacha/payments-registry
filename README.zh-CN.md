@@ -166,3 +166,14 @@ python3 scripts/validate.py
 ## 初始数据从哪来
 
 paychacha.com 在 2026-11-24 读取了八家服务商（Stripe、Adyen、Airwallex、Antom、dLocal、Nuvei、PayerMax、KyrenPay）公开的支付方式清单，把 1314 条按品牌合并成每个品牌一条，并去掉了不能用于线上收款的条目。`scripts/import_paychacha.py` 把那份数据转成了这里的文件，各字段怎么得出的写在脚本开头的说明里。
+
+## 这八家怎样保持更新
+
+由维护者手动运行 `python3 scripts/refresh.py`。它重新读取这八家的公开页面（[`scripts/fetch.py`](scripts/fetch.py)，每家一个解析器），按 [`scripts/fetch-map/`](scripts/fetch-map/README.md) 判断每个条目是哪个支付方式，然后重写这八家的 `coverage`，`checked` 记为当天。
+
+- 别的都不改。支付方式的名称、类型和国家由人决定。
+- 没见过的条目会列在报告里，在有人指明它是哪个支付方式之前不进数据。从服务商页面上消失的条目也会列出，在有人删除之前保留。
+- 服务商自己填写的条目（`source_type: self_reported`）不会被覆盖。
+- 结果和其他修改一样，以 pull request 提交。没有任何自动流程运行它。
+
+其他服务商没有解析器：它们的覆盖关系靠人工补充，或由服务商自己填写。
