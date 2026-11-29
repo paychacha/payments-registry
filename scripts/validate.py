@@ -3,16 +3,24 @@
 
     pip install -r requirements.txt
     python3 scripts/validate.py
+    python3 scripts/validate.py --previous registry.json   # also: no id has disappeared since then
 
 Prints one line per problem and exits with 1 if there is any. The pull request check runs this.
 
 Beyond schema/method.schema.json and schema/provider.schema.json it checks that:
   - a file's name is its id, and ids are unique;
+  - names and aliases are plain text: single spaces, no < or >, no control or invisible characters
+    (other websites print them);
   - countries are ISO 3166-1 alpha-2 codes and currencies current ISO 4217 codes (scripts/codes.py);
   - no two methods have the same name, and no alias is another method's name;
   - a coverage entry names an existing method, once per provider, in order of method id;
-  - `checked` is a real date, not in the future.
+  - `checked` is a real date, not in the future;
+  - data/moved.yaml maps ids that have left to an id that exists, or to nothing, and no id in it is
+    in use again;
+  - with --previous (a registry.json built earlier, see build.py): every id in that file is still
+    here or is in data/moved.yaml. The pull request check compares with the published file.
 """
+import argparse
 import collections
 import datetime
 import glob
@@ -70,6 +78,18 @@ def codes(path, where, values, known, kind):
             problem(path, f"{where}: {value} is not {kind}")
 
 
+def text(path, where, value):
+    """Names and aliases are printed by other websites, so they are plain text and nothing else."""
+    if not isinstance(value, str):
+        return
+    if value != " ".join(value.split()):
+        problem(path, f"{where}: {value!r} has spaces at the ends, repeated spaces or a tab; use single plain spaces")
+    if "<" in value or ">" in value:
+        problem(path, f"{where}: {value!r} contains < or >, which a name cannot have")
+    if any(unicodedata.category(c).startswith("C") for c in value):
+        problem(path, f"{where}: {value!r} has a control or invisible character; type the name again by hand")
+
+
 def load(kind, schema_name):
     schema = json.load(open(os.path.join(ROOT, "schema", schema_name), encoding="utf8"))
     validator = jsonschema.Draft202012Validator(schema)
@@ -97,16 +117,78 @@ def load(kind, schema_name):
                 message = "use either `global: true` or `countries`, not both"
             elif error.validator == "dependentRequired":
                 message = "`merchant_countries` needs `merchant_countries_source`, the public page that lists them"
+            elif error.validator == "pattern" and str(error.validator_value).startswith("^https"):
+                message = (f"{error.instance!r} must be an https:// address without spaces, quotes, < or >"
+                           " (write ' as %27 and a space as %20)")
             else:
                 message = error.message
             problem(path, f"{where}: {message}")
+        text(path, "name", item.get("name"))
+        for alias in item.get("aliases") if isinstance(item.get("aliases"), list) else []:
+            text(path, "aliases", alias)
         if item.get("id") != name[: -len(".yaml")]:
             problem(path, f"id is {item.get('id')!r}; it must be the file name without .yaml")
         items[name[: -len(".yaml")]] = (path, item)
     return items
 
 
-def main():
+SLUG = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+
+
+def load_moved(current):
+    """data/moved.yaml: {"methods": {old id: new id or None}, "providers": {...}}."""
+    path = os.path.join(ROOT, "data", "moved.yaml")
+    moved = {"methods": {}, "providers": {}}
+    if not os.path.exists(path):
+        return moved
+    try:
+        with open(path, encoding="utf8") as f:
+            data = yaml.load(f, Loader=Loader)
+    except yaml.YAMLError as error:
+        problem(path, f"not valid YAML: {' '.join(str(error).split())}")
+        return moved
+    if not isinstance(data, dict) or set(data) - set(moved):
+        problem(path, "expected `methods:` and `providers:` at the top level and nothing else")
+        return moved
+    for kind in moved:
+        entries = data.get(kind) or {}
+        if not isinstance(entries, dict):
+            problem(path, f"{kind}: expected lines of the form `old-id: new-id` or `old-id: null`")
+            continue
+        for old, new in entries.items():
+            if not isinstance(old, str) or not SLUG.fullmatch(old):
+                problem(path, f"{kind}: {old!r} is not an id")
+            elif old in current[kind]:
+                problem(path, f"{kind}: {old} is in use (data/{kind}/{old}.yaml); an id that has moved is never used again")
+            elif new is not None and new not in current[kind]:
+                problem(path, f"{kind}: {old} points to {new!r}, which is not in data/{kind}/; write the id it became, or null if it was removed")
+            else:
+                moved[kind][old] = new
+    return moved
+
+
+def compare(previous, current, moved):
+    """Every id in an earlier registry.json is still here, or data/moved.yaml says where it went."""
+    try:
+        with open(previous, encoding="utf8") as f:
+            before = json.load(f)
+        ids = {kind: {item["id"] for item in before[kind]} for kind in current}
+        gone = {kind: set((before.get("moved") or {}).get(kind) or {}) for kind in current}
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        problem(previous, f"cannot read it as a registry.json: {error}")
+        return
+    path = os.path.join(ROOT, "data", "moved.yaml")
+    for kind in current:
+        for id_ in sorted(ids[kind] - set(current[kind]) - set(moved[kind])):
+            problem(path, f"{kind}: data/{kind}/{id_}.yaml is gone. Ids are permanent: put the file back, or add "
+                          f"`{id_}: <the id it became>` (or `{id_}: null` if it was removed) under `{kind}:`")
+        for id_ in sorted(gone[kind] - set(moved[kind])):
+            problem(path, f"{kind}: the entry for {id_} was deleted; entries here are kept for good")
+
+
+def check(previous=None):
+    """Run every check. Returns the methods and providers by id, the number of coverage entries and
+    the moved ids; what is wrong is in `problems`."""
     methods = load("methods", "method.schema.json")
     providers = load("providers", "provider.schema.json")
 
@@ -157,6 +239,18 @@ def main():
                 except ValueError:
                     problem(path, f"{where}: checked {row['checked']} is not a date")
 
+    current = {"methods": methods, "providers": providers}
+    moved = load_moved(current)
+    if previous:
+        compare(previous, current, moved)
+    return ({id_: method for id_, (_, method) in methods.items()},
+            {id_: provider for id_, (_, provider) in providers.items()}, rows, moved)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Check every file under data/.")
+    parser.add_argument("--previous", help="a registry.json built earlier: no id in it may have disappeared")
+    methods, providers, rows, _ = check(parser.parse_args().previous)
     if problems:
         print("\n".join(problems))
         sys.exit(f"\n{len(problems)} problem(s).")

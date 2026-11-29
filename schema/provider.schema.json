@@ -12,7 +12,7 @@
       "type": "string",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
     },
-    "name": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
     "website": { "$ref": "#/$defs/https" },
     "roles": {
       "description": "Every role the company plays; each value is defined in GLOSSARY.md.",
@@ -44,7 +44,7 @@
   },
   "dependentRequired": { "merchant_countries": ["merchant_countries_source"] },
   "$defs": {
-    "https": { "type": "string", "pattern": "^https://[^\\s]+$" },
+    "https": { "type": "string", "maxLength": 300, "pattern": "^https://[A-Za-z0-9.-]+(:[0-9]+)?(/[^\\s\"'<>\\\\`{}|^]*)?$" },
     "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
     "coverage": {
       "type": "object",

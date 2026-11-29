@@ -537,7 +537,7 @@ coverage:
   - method: touch-n-go
     countries: [MY]
     currencies: [MYR]
-    source: https://www.airwallex.com/docs/payments/payment-methods/apac/touch-'n-go
+    source: https://www.airwallex.com/docs/payments/payment-methods/apac/touch-%27n-go
     source_type: provider_docs
     checked: 2026-11-24
   - method: truemoney
