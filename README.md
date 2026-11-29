@@ -28,6 +28,16 @@ As of 2026-11-28 it holds:
 - **49 providers**: payment service providers, acquirers, gateways, payment facilitators, merchants of record and aggregators.
 - **1,265 coverage entries** for the 9 providers whose public method lists have been read so far. Each says that a provider supports a method, where, and links to the public page that shows it.
 
+## Payment methods by region
+
+<p align="center">
+  <a href="https://paychacha.com/payment-methods"><img src="https://raw.githubusercontent.com/paychacha/.github/main/assets/payment-map-en.png" alt="Payment methods around the world: 116 methods in 12 regions, coloured by type" width="100%"></a>
+</p>
+
+The picture is drawn from this data: in each region, up to 14 methods, the ones supported by the most providers in the registry, each by at least two. A method belongs to the region that holds most of its payer countries. It was drawn on 2026-11-28 by [a script](https://github.com/paychacha/.github/tree/main/tools/payment-map) and shows a small part of the data; the files below hold all 715 methods.
+
+Logos and brand names belong to their owners and are shown only to identify each payment method. They are not part of the open data (CC BY 4.0 does not cover them), and their use does not imply any affiliation or endorsement. If you own a mark and want it removed, write to hello@paychacha.com or open an issue.
+
 ## What is in it
 
 ```
