@@ -44,6 +44,13 @@
       "description": "Payers are worldwide (Visa, PayPal). Used instead of `countries`.",
       "const": true
     },
+    "excluded_countries": {
+      "description": "With `global`: countries where payers cannot use the brand, when its own pages say so. ISO 3166-1 alpha-2.",
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[A-Z]{2}$" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
     "countries": {
       "description": "Where the brand's payers mainly are. ISO 3166-1 alpha-2. Left out when no source says.",
       "type": "array",
@@ -65,5 +72,6 @@
       "pattern": "^https://[A-Za-z0-9.-]+(:[0-9]+)?(/[^\\s\"'<>\\\\`{}|^]*)?$"
     }
   },
-  "not": { "required": ["global", "countries"] }
+  "not": { "required": ["global", "countries"] },
+  "dependentRequired": { "excluded_countries": ["global"] }
 }

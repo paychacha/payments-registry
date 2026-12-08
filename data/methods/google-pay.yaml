@@ -2,3 +2,4 @@ id: google-pay
 name: Google Pay
 type: wallet
 global: true
+excluded_countries: [CN, CU, ID, IR, KP, KR, RU, SY, TR]

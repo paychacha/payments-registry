@@ -110,13 +110,16 @@ def load(kind, schema_name):
         if not isinstance(item, dict):
             problem(path, "expected fields (id, name, ...) at the top level")
             continue
-        norway = lambda error: error.instance is False and "countries" in [str(p) for p in error.absolute_path]
+        norway = lambda error: error.instance is False and any(
+            str(p) in ("countries", "excluded_countries") for p in error.absolute_path)
         for error in sorted(validator.iter_errors(item), key=lambda e: list(map(str, e.absolute_path))):
             if norway(error) or any(norway(e) for e in error.context or []):
                 continue  # said better by codes()
             where = ".".join(str(p) for p in error.absolute_path) or "file"
             if error.validator == "not":
                 message = "use either `global: true` or `countries`, not both"
+            elif error.validator == "dependentRequired" and "excluded_countries" in error.validator_value:
+                message = "`excluded_countries` goes with `global: true`: for other methods, leave the country out of `countries`"
             elif error.validator == "dependentRequired":
                 message = "`merchant_countries` needs `merchant_countries_source`, the public page that lists them"
             elif error.validator == "pattern" and str(error.validator_value).startswith("^https"):
@@ -229,6 +232,7 @@ def check(previous=None):
             names.setdefault(exact(method["name"]), id_)
     for id_, (path, method) in methods.items():
         codes(path, "countries", method.get("countries"), COUNTRIES, "an ISO 3166-1 alpha-2 country code")
+        codes(path, "excluded_countries", method.get("excluded_countries"), COUNTRIES, "an ISO 3166-1 alpha-2 country code")
         codes(path, "currencies", method.get("currencies"), CURRENCIES, "a current ISO 4217 currency code")
         seen = {same(method["name"])} if isinstance(method.get("name"), str) else set()
         for alias in method.get("aliases") if isinstance(method.get("aliases"), list) else []:

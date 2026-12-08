@@ -88,6 +88,7 @@ coverage:
 | `type` | One of 11 kinds: `card`, `wallet`, `real_time_payment`, `bank_redirect`, `bank_transfer`, `cash_voucher`, `bnpl`, `prepaid_voucher`, `bank_debit`, `carrier_billing`, `stablecoin`. Each is defined in the [glossary](GLOSSARY.md#payment-method-types). |
 | `countries` | Where the brand's payers mainly are, as ISO 3166-1 alpha-2 codes. `XK` stands for Kosovo. |
 | `global` | `true` in place of `countries` for a brand used worldwide, such as Visa or PayPal. |
+| `excluded_countries` | With `global`: the countries where payers cannot use the brand, as the brand's own pages say. Google Pay has nine, mainland China, Indonesia and South Korea among them: the countries missing from [Google's list](https://support.google.com/googlepay/answer/12429287) of places where people can pay with it online. Dependent territories are not judged. |
 | `currencies` | The currencies payers pay in, as ISO 4217 codes. |
 | `website` | The brand's own site. |
 
