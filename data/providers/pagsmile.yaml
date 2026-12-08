@@ -1,0 +1,591 @@
+id: pagsmile
+name: Pagsmile
+website: https://www.pagsmile.com
+roles: [psp]
+coverage:
+  - method: alfamart-group
+    countries: [ID]
+    currencies: [IDR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: alipay
+    countries: [CN]
+    currencies: [CNY]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: alipay-hk
+    countries: [HK]
+    currencies: [HKD]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: alipay-plus
+    countries: [PH]
+    currencies: [PHP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: amex
+    countries: [JP]
+    currencies: [JPY]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/japan/creditcard
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: apple-pay
+    global: true
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: au-pay
+    countries: [JP]
+    currencies: [JPY]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/japan/wallet-1
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: bancolombia
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: bank-transfer
+    countries: [AR, CL, EC, ID, KR, NG, PE, TH, TW, VN]
+    currencies: [ARS, CLP, IDR, KRW, NGN, PEN, TWD, USD, VND]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: bkash
+    countries: [BD]
+    currencies: [BDT]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: blik
+    countries: [PL]
+    currencies: [PLN]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/poland/blik-redirect
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: boost
+    countries: [MY]
+    currencies: [MYR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: bpi
+    countries: [PH]
+    currencies: [PHP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: bre-b-qr
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: carnet
+    countries: [MX]
+    currencies: [MXN]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/mexico/creditcard
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: d-barai
+    countries: [JP]
+    currencies: [JPY]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/japan/wallet-1
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: dale
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: dana
+    countries: [ID]
+    currencies: [IDR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: daviplata
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: dc-next
+    countries: [TJ]
+    currencies: [TJS]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: debin
+    countries: [AR]
+    currencies: [ARS]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: debito-inmediato
+    countries: [VE]
+    currencies: [VES]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/venezuela/debito-inmediato
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: diners-club
+    countries: [JP]
+    currencies: [JPY]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/japan/creditcard
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: discover
+    countries: [GB, HK, JP, US]
+    currencies: [EUR, GBP, HKD, JPY, USD]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: easypaisa
+    countries: [PK]
+    currencies: [PKR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: efecty
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: fawry
+    countries: [EG]
+    currencies: [EGP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: fpx
+    countries: [MY]
+    currencies: [MYR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: gana
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: gcash
+    countries: [PH]
+    currencies: [PHP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: google-pay
+    global: true
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: grabpay
+    countries: [MY, SG]
+    currencies: [MYR, SGD]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: indonesia-virtual-account
+    countries: [ID]
+    currencies: [IDR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: jazzcash
+    countries: [PK]
+    currencies: [PKR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: jcb
+    countries: [JP]
+    currencies: [JPY]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/japan/creditcard
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: jkopay
+    countries: [TW]
+    currencies: [TWD]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: kakao-pay
+    countries: [KR]
+    currencies: [KRW]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: khipu
+    countries: [AR, CL]
+    currencies: [ARS, CLP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: knet
+    countries: [KW]
+    currencies: [KWD]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: korean-cards
+    countries: [KR]
+    currencies: [KRW]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/korea/creditcard
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: loterica
+    countries: [BR]
+    currencies: [BRL]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: mach
+    countries: [CL]
+    currencies: [CLP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: mada
+    countries: [SA]
+    currencies: [SAR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: mastercard
+    countries: [MX]
+    currencies: [MXN]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/mexico/creditcard
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: mcash
+    countries: [MY]
+    currencies: [MYR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: merpay
+    countries: [JP]
+    currencies: [JPY]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: mobile-money
+    countries: [GH, KE, UG]
+    currencies: [GHS, KES, UGX]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: mobile-wallets-egypt
+    countries: [EG]
+    currencies: [EGP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: momo
+    countries: [VN]
+    currencies: [VND]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: movii
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: multibanco
+    currencies: [EUR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: nagad
+    countries: [BD]
+    currencies: [BDT]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: naver-pay
+    countries: [KR]
+    currencies: [KRW]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: nequi
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: netbanking
+    countries: [IN]
+    currencies: [INR]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/india/netbanking
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: ovo
+    countries: [ID]
+    currencies: [IDR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: oxxo
+    countries: [MX]
+    currencies: [MXN]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: pago-movil
+    countries: [VE]
+    currencies: [VES]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/venezuela/pago-movil
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: pagoefectivo
+    countries: [PE]
+    currencies: [PEN]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: papara
+    countries: [TR]
+    currencies: [TRY]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: payco
+    countries: [KR]
+    currencies: [KRW]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: payconiq
+    currencies: [EUR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: paypal
+    currencies: [USD]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: paypay
+    countries: [JP]
+    currencies: [JPY]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/japan/paypay
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: paysafecard
+    countries: [AU, CA, US]
+    currencies: [AUD, CAD, EUR, GBP, USD]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: payu
+    countries: [CZ, PL]
+    currencies: [CZK, PLN]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: picpay
+    countries: [BR]
+    currencies: [BRL]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: pix
+    countries: [BR]
+    currencies: [BRL]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: plin
+    countries: [PE]
+    currencies: [PEN]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: promptpay
+    countries: [TH]
+    currencies: [THB]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: pse
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: qr-ph
+    countries: [PH]
+    currencies: [PHP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: qris
+    countries: [ID]
+    currencies: [IDR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: rabbit-line-pay
+    countries: [TH]
+    currencies: [THB]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: rakuten-pay
+    countries: [JP]
+    currencies: [JPY]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: rapipago
+    countries: [AR]
+    currencies: [ARS]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: rappipay
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: samsung-pay
+    countries: [KR]
+    currencies: [KRW]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: shopeepay
+    countries: [ID, MY, SG]
+    currencies: [IDR, MYR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: sinpe-movil
+    countries: [CR]
+    currencies: [CRC]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: spei
+    countries: [MX]
+    currencies: [MXN]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: stc-pay
+    countries: [BH]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: tapp
+    countries: [CL]
+    currencies: [CLP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: todito-cash
+    countries: [MX]
+    currencies: [MXN]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: toss-pay
+    countries: [KR]
+    currencies: [KRW]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: touch-n-go
+    countries: [MY]
+    currencies: [MYR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: tpaga
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: transfiya
+    countries: [CO]
+    currencies: [COP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: troy
+    countries: [TR]
+    currencies: [TRY]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: truemoney
+    countries: [TH]
+    currencies: [THB]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: trustly
+    currencies: [EUR]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: upi
+    countries: [IN]
+    currencies: [INR]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/india/upi
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: vietqr
+    countries: [VN]
+    currencies: [VND]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/vietnam/vietqr
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: visa
+    countries: [MX]
+    currencies: [MXN]
+    source: https://docs.pagsmile.com/reference/payin/submit-a-payin/mexico/creditcard
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: webpay
+    countries: [CL]
+    currencies: [CLP]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: wechat-pay
+    currencies: [EUR, GBP, USD]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: wechat-pay-hk
+    countries: [HK]
+    currencies: [HKD]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: yape
+    countries: [PE]
+    currencies: [PEN]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08
+  - method: zalopay
+    countries: [VN]
+    currencies: [VND]
+    source: https://docs.pagsmile.com/reference/payin/data/payment-method
+    source_type: provider_docs
+    checked: 2026-12-08

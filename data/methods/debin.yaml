@@ -1,0 +1,5 @@
+id: debin
+name: DEBIN
+type: bank_debit
+countries: [AR]
+currencies: [ARS]

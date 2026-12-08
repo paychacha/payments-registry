@@ -1,0 +1,5 @@
+id: pago-movil
+name: Pago Móvil
+type: real_time_payment
+countries: [VE]
+currencies: [VES]

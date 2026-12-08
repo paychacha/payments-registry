@@ -1,0 +1,5 @@
+id: bkash
+name: bKash
+type: wallet
+countries: [BD]
+currencies: [BDT]

@@ -1,0 +1,5 @@
+id: mcash
+name: MCash
+type: wallet
+countries: [MY]
+currencies: [MYR]

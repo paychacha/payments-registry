@@ -1,0 +1,5 @@
+id: tapp
+name: TAPP
+type: wallet
+countries: [CL]
+currencies: [CLP]
