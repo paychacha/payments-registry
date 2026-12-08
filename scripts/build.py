@@ -42,10 +42,10 @@ import sys
 
 import validate
 
-METHOD = ["id", "name", "aliases", "type", "global", "countries", "currencies", "website"]
+METHOD = ["id", "name", "aliases", "type", "global", "excluded_countries", "countries", "currencies", "website"]
 PROVIDER = ["id", "name", "website", "roles", "merchant_countries", "merchant_countries_source", "maintainers"]
 COVERAGE = ["method", "global", "countries", "currencies", "source", "source_type", "checked"]
-SORTED = {"countries", "currencies", "merchant_countries"}
+SORTED = {"countries", "excluded_countries", "currencies", "merchant_countries"}
 
 
 def pick(item, fields):

@@ -88,6 +88,7 @@ coverage:
 | `type` | 11 类之一：`card`、`wallet`、`real_time_payment`、`bank_redirect`、`bank_transfer`、`cash_voucher`、`bnpl`、`prepaid_voucher`、`bank_debit`、`carrier_billing`、`stablecoin`。定义见[术语表](GLOSSARY.zh-CN.md#支付方式类型)。 |
 | `countries` | 付款人主要在哪些国家，ISO 3166-1 两位代码。`XK` 表示科索沃。 |
 | `global` | 全球通用的品牌（如 Visa、PayPal）写 `true`，代替 `countries`。 |
+| `excluded_countries` | 与 `global` 一起用：付款人用不了这个品牌的国家，以品牌自己的页面为准。Google Pay 写了九个，包括中国内地、印度尼西亚和韩国：[Google 列出的可在线付款地区](https://support.google.com/googlepay/answer/12429287)里没有它们。海外属地不作判断。 |
 | `currencies` | 付款人用什么币种付款，ISO 4217 代码。 |
 | `website` | 品牌官网。 |
 
