@@ -22,11 +22,11 @@ An open record of which payment methods people use in each country, and which pa
 
 Browse it by country at **[paychacha.com/payment-methods](https://paychacha.com/payment-methods)**.
 
-As of 2026-11-28 it holds:
+As of 2026-12-08 it holds:
 
-- **715 payment methods** used by payers in 153 countries and territories: Alipay, iDEAL, Pix, Visa and the long tail of local wallets, banks and cash networks.
-- **49 providers**: payment service providers, acquirers, gateways, payment facilitators, merchants of record and aggregators.
-- **1,264 coverage entries** for the 9 providers whose public method lists have been read so far. Each says that a provider supports a method, where, and links to the public page that shows it.
+- **729 payment methods** used by payers in 153 countries and territories: Alipay, iDEAL, Pix, Visa and the long tail of local wallets, banks and cash networks.
+- **50 providers**: payment service providers, acquirers, gateways, payment facilitators, merchants of record and aggregators.
+- **1,363 coverage entries** for the 10 providers whose public method lists have been read so far. Each says that a provider supports a method, where, and links to the public page that shows it.
 
 ## Payment methods by region
 
@@ -34,7 +34,7 @@ As of 2026-11-28 it holds:
   <a href="https://paychacha.com/payment-methods"><img src="https://raw.githubusercontent.com/paychacha/.github/main/assets/payment-map-en.png" alt="Payment methods around the world: 116 methods in 12 regions, coloured by type" width="100%"></a>
 </p>
 
-The picture is drawn from this data: in each region, up to 14 methods, the ones supported by the most providers in the registry, each by at least two. A method belongs to the region that holds most of its payer countries. It was drawn on 2026-11-28 by [a script](https://github.com/paychacha/.github/tree/main/tools/payment-map) and shows a small part of the data; the files below hold all 715 methods.
+The picture is drawn from this data: in each region, up to 14 methods, the ones supported by the most providers in the registry, each by at least two. A method belongs to the region that holds most of its payer countries. It was drawn on 2026-11-28 by [a script](https://github.com/paychacha/.github/tree/main/tools/payment-map) and shows a small part of the data; the files below hold all 729 methods.
 
 Logos and brand names belong to their owners and are shown only to identify each payment method. They are not part of the open data (CC BY 4.0 does not cover them), and their use does not imply any affiliation or endorsement. If you own a mark and want it removed, write to hello@paychacha.com or open an issue.
 
@@ -118,8 +118,8 @@ Each coverage entry has:
 - **Coverage is what a provider's public pages said on the `checked` date.** Providers change their lists without notice. Follow `source` before relying on an entry.
 - **`countries` means payer countries.** Adyen publishes the countries where merchants can use a method, not where its payers are, so its entries have no `countries`.
 - **A method's `currencies` are only the national currencies of its countries.** A provider's coverage entry often lists more, because providers also publish the currencies they settle in.
-- **Roles are listed only where a public source shows them.** For 40 providers they were checked, 39 of them on 2026-11-25 and Anyway on 2026-11-28, against legal terms, documentation, regulators' registers and Mastercard's payment facilitator list; a role that could not be shown is left out, so a provider may play more roles than its file says. The roles of the first eight providers with coverage, and of OKX Pay, are a first reading and not yet checked. Corrections are welcome.
-- **40 of the 49 providers have no coverage yet.** They are listed so that they can add their own.
+- **Roles are listed only where a public source shows them.** For 41 providers they were checked, 39 of them on 2026-11-25, Anyway on 2026-11-28 and Pagsmile on 2026-12-08, against legal terms, documentation, regulators' registers and Mastercard's payment facilitator list; a role that could not be shown is left out, so a provider may play more roles than its file says. The roles of the first eight providers with coverage, and of OKX Pay, are a first reading and not yet checked. Corrections are welcome.
+- **40 of the 50 providers have no coverage yet.** They are listed so that they can add their own.
 
 ## What is not in it
 

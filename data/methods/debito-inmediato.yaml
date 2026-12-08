@@ -1,0 +1,5 @@
+id: debito-inmediato
+name: Débito Inmediato
+type: bank_debit
+countries: [VE]
+currencies: [VES]
