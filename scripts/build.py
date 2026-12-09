@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the whole registry as one JSON file, for programs that would rather not read 765 YAML files.
+"""Write the whole registry as one JSON file, for programs that would rather not read hundreds of YAML files.
 
     pip install -r requirements.txt
     python3 scripts/build.py                      # writes dist/registry.json
