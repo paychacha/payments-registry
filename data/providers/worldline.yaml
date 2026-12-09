@@ -1,0 +1,5 @@
+id: worldline
+name: Worldline
+website: https://worldline.com
+roles: [psp, acquirer, gateway, payfac]
+coverage: []

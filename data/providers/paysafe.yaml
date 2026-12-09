@@ -1,0 +1,5 @@
+id: paysafe
+name: Paysafe
+website: https://www.paysafe.com
+roles: [psp, acquirer, gateway, payfac]
+coverage: []

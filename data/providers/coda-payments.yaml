@@ -1,0 +1,5 @@
+id: coda-payments
+name: Coda Payments
+website: https://www.coda.co
+roles: [psp, mor]
+coverage: []
