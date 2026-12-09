@@ -2,9 +2,9 @@
  "schema_version": 1,
  "source": "https://github.com/paychacha/payments-registry",
  "license": "CC-BY-4.0",
- "commit": "086018092988a00ea98010c943c7f55434687433",
- "updated": "2026-12-08",
- "counts": {"methods": 729, "providers": 50, "coverage": 1363},
+ "commit": "c45af6afcc1a52071e51b3a573f2d224280c4c71",
+ "updated": "2026-12-09",
+ "counts": {"methods": 729, "providers": 57, "coverage": 1363},
  "moved": {"methods": {}, "providers": {}},
  "methods": [
   {"id": "1voucher", "name": "1voucher", "type": "prepaid_voucher", "countries": ["ZA"], "currencies": ["ZAR"]},
@@ -372,7 +372,7 @@
   {"id": "loterica", "name": "Loterica", "type": "cash_voucher", "countries": ["BR"], "currencies": ["BRL"]},
   {"id": "lotte", "name": "Lotte", "type": "card", "countries": ["KR"], "currencies": ["KRW"]},
   {"id": "m-lhuillier", "name": "M Lhuillier", "type": "cash_voucher", "countries": ["PH"], "currencies": ["PHP"]},
-  {"id": "m-pesa", "name": "M-Pesa", "aliases": ["Vodacom Mobile Money", "VodaCom"], "type": "wallet", "countries": ["KE", "TZ"], "currencies": ["TZS"]},
+  {"id": "m-pesa", "name": "M-Pesa", "aliases": ["Vodacom Mobile Money", "VodaCom"], "type": "wallet", "countries": ["KE", "TZ"], "currencies": ["KES", "TZS"]},
   {"id": "mach", "name": "Mach", "aliases": ["MACHBANK"], "type": "wallet", "countries": ["CL"], "currencies": ["CLP"]},
   {"id": "macro", "name": "Banco Macro", "aliases": ["Macro"], "type": "bank_transfer", "countries": ["AR"]},
   {"id": "mada", "name": "Mada", "type": "card", "countries": ["SA"], "currencies": ["SAR"]},
@@ -1111,6 +1111,7 @@
   {"id": "bitpay", "name": "BitPay", "website": "https://www.bitpay.com", "roles": ["psp"], "coverage": []},
   {"id": "braintree", "name": "Braintree", "website": "https://www.braintreepayments.com", "roles": ["psp", "gateway", "payfac"], "coverage": []},
   {"id": "checkout-com", "name": "Checkout.com", "website": "https://www.checkout.com", "roles": ["psp", "acquirer", "gateway", "payfac"], "coverage": []},
+  {"id": "coda-payments", "name": "Coda Payments", "website": "https://www.coda.co", "roles": ["psp", "mor"], "coverage": []},
   {"id": "coinbase-business", "name": "Coinbase Business", "website": "https://www.coinbase.com/business", "roles": ["psp"], "coverage": []},
   {"id": "coingate", "name": "CoinGate", "website": "https://coingate.com", "roles": ["psp"], "coverage": []},
   {"id": "coinpayments", "name": "CoinPayments", "website": "https://www.coinpayments.net", "roles": ["psp"], "coverage": []},
@@ -1338,6 +1339,9 @@
   {"id": "dodo-payments", "name": "Dodo Payments", "website": "https://dodopayments.com", "roles": ["gateway", "mor"], "coverage": []},
   {"id": "ebanx", "name": "EBANX", "website": "https://www.ebanx.com", "roles": ["psp", "payfac", "aggregator"], "coverage": []},
   {"id": "fastspring", "name": "FastSpring", "website": "https://fastspring.com", "roles": ["mor"], "coverage": []},
+  {"id": "fiserv", "name": "Fiserv", "website": "https://www.fiserv.com", "roles": ["psp", "acquirer", "payfac"], "coverage": []},
+  {"id": "flutterwave", "name": "Flutterwave", "website": "https://flutterwave.com", "roles": ["psp", "payfac"], "coverage": []},
+  {"id": "global-payments", "name": "Global Payments", "website": "https://www.globalpayments.com", "roles": ["psp", "acquirer", "payfac"], "coverage": []},
   {"id": "gumroad", "name": "Gumroad", "website": "https://gumroad.com", "roles": ["mor"], "coverage": []},
   {"id": "infini", "name": "Infini", "website": "https://infini.money", "roles": ["psp"], "coverage": []},
   {"id": "kyrenpay", "name": "KyrenPay", "website": "https://kyrenpay.com", "roles": ["mor"], "coverage": [
@@ -1367,6 +1371,7 @@
   ]},
   {"id": "lemon-squeezy", "name": "Lemon Squeezy", "website": "https://www.lemonsqueezy.com", "roles": ["mor"], "coverage": []},
   {"id": "mollie", "name": "Mollie", "website": "https://www.mollie.com", "roles": ["psp", "acquirer", "payfac", "aggregator"], "coverage": []},
+  {"id": "nexi", "name": "Nexi", "website": "https://www.nexigroup.com", "roles": ["psp", "acquirer", "gateway"], "coverage": []},
   {"id": "nowpayments", "name": "NOWPayments", "website": "https://nowpayments.io", "roles": ["psp"], "coverage": []},
   {"id": "nuvei", "name": "Nuvei", "website": "https://www.nuvei.com", "roles": ["psp", "acquirer", "gateway"], "coverage": [
    {"method": "1voucher", "countries": ["ZA"], "currencies": ["ZAR"], "source": "https://www.nuvei.com/apm/1voucher", "source_type": "provider_docs", "checked": "2026-11-28"},
@@ -2025,6 +2030,7 @@
    {"method": "wechat-pay-hk", "countries": ["HK"], "currencies": ["HKD"], "source": "https://docs.payermax.com/en/202606-version/acquiring/payment-method-capabilities/payment-method-list/standard-acquiring-products.html", "source_type": "provider_docs", "checked": "2026-11-28"}
   ]},
   {"id": "paypal", "name": "PayPal", "website": "https://www.paypal.com", "roles": ["psp", "gateway", "payfac"], "coverage": []},
+  {"id": "paysafe", "name": "Paysafe", "website": "https://www.paysafe.com", "roles": ["psp", "acquirer", "gateway", "payfac"], "coverage": []},
   {"id": "payssion", "name": "Payssion", "website": "https://www.payssion.com", "roles": ["psp", "aggregator"], "coverage": []},
   {"id": "payu", "name": "PayU", "website": "https://corporate.payu.com", "roles": ["psp", "payfac", "aggregator"], "coverage": []},
   {"id": "pingpong", "name": "PingPong", "website": "https://www.pingpongx.com", "roles": ["psp", "payfac", "aggregator"], "coverage": []},
@@ -2159,6 +2165,7 @@
   ]},
   {"id": "useepay", "name": "UseePay", "website": "https://www.useepay.com", "roles": ["psp", "acquirer", "aggregator"], "coverage": []},
   {"id": "waffo", "name": "Waffo", "website": "https://waffo.com", "roles": ["psp", "mor"], "coverage": []},
+  {"id": "worldline", "name": "Worldline", "website": "https://worldline.com", "roles": ["psp", "acquirer", "gateway", "payfac"], "coverage": []},
   {"id": "worldpay", "name": "Worldpay", "website": "https://www.worldpay.com", "roles": ["psp", "acquirer", "gateway"], "coverage": []},
   {"id": "xendit", "name": "Xendit", "website": "https://www.xendit.co", "roles": ["psp", "gateway", "payfac", "aggregator"], "coverage": []}
  ]
