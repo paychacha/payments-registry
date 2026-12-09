@@ -1,0 +1,5 @@
+id: dukpay
+name: Dukpay
+website: https://dukpay.com
+roles: [psp, aggregator]
+coverage: []
