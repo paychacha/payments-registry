@@ -1,0 +1,5 @@
+id: global-payments
+name: Global Payments
+website: https://www.globalpayments.com
+roles: [psp, acquirer, payfac]
+coverage: []

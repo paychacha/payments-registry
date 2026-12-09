@@ -22,10 +22,10 @@ An open record of which payment methods people use in each country, and which pa
 
 Browse it by country at **[paychacha.com/payment-methods](https://paychacha.com/payment-methods)**.
 
-As of 2026-12-08 it holds:
+As of 2026-12-09 it holds:
 
 - **729 payment methods** used by payers in 153 countries and territories: Alipay, iDEAL, Pix, Visa and the long tail of local wallets, banks and cash networks.
-- **50 providers**: payment service providers, acquirers, gateways, payment facilitators, merchants of record and aggregators.
+- **57 providers**: payment service providers, acquirers, gateways, payment facilitators, merchants of record and aggregators.
 - **1,363 coverage entries** for the 10 providers whose public method lists have been read so far. Each says that a provider supports a method, where, and links to the public page that shows it.
 
 ## Payment methods by region
@@ -119,8 +119,8 @@ Each coverage entry has:
 - **Coverage is what a provider's public pages said on the `checked` date.** Providers change their lists without notice. Follow `source` before relying on an entry.
 - **`countries` means payer countries.** Adyen publishes the countries where merchants can use a method, not where its payers are, so its entries have no `countries`.
 - **A method's `currencies` are only the national currencies of its countries.** A provider's coverage entry often lists more, because providers also publish the currencies they settle in.
-- **Roles are listed only where a public source shows them.** For 41 providers they were checked, 39 of them on 2026-11-25, Anyway on 2026-11-28 and Pagsmile on 2026-12-08, against legal terms, documentation, regulators' registers and Mastercard's payment facilitator list; a role that could not be shown is left out, so a provider may play more roles than its file says. The roles of the first eight providers with coverage, and of OKX Pay, are a first reading and not yet checked. Corrections are welcome.
-- **40 of the 50 providers have no coverage yet.** They are listed so that they can add their own.
+- **Roles are listed only where a public source shows them.** For 48 providers they were checked, 39 of them on 2026-11-25, Anyway on 2026-11-28, Pagsmile on 2026-12-08 and seven on 2026-12-09, against legal terms, documentation, regulators' registers and reports, and Mastercard's payment facilitator list; a role that could not be shown is left out, so a provider may play more roles than its file says. The roles of the first eight providers with coverage, and of OKX Pay, are a first reading and not yet checked. Corrections are welcome.
+- **47 of the 57 providers have no coverage yet.** They are listed so that they can add their own.
 
 ## What is not in it
 

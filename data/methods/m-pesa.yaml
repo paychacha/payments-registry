@@ -5,4 +5,4 @@ aliases:
   - VodaCom
 type: wallet
 countries: [KE, TZ]
-currencies: [TZS]
+currencies: [KES, TZS]
