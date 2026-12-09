@@ -2,9 +2,9 @@
  "schema_version": 1,
  "source": "https://github.com/paychacha/payments-registry",
  "license": "CC-BY-4.0",
- "commit": "c45af6afcc1a52071e51b3a573f2d224280c4c71",
+ "commit": "d94fafbce3fcc61773842613a41f021fa843ef8b",
  "updated": "2026-12-09",
- "counts": {"methods": 729, "providers": 57, "coverage": 1363},
+ "counts": {"methods": 729, "providers": 58, "coverage": 1363},
  "moved": {"methods": {}, "providers": {}},
  "methods": [
   {"id": "1voucher", "name": "1voucher", "type": "prepaid_voucher", "countries": ["ZA"], "currencies": ["ZAR"]},
@@ -1337,6 +1337,7 @@
    {"method": "zimple", "countries": ["PY"], "source": "https://docs.dlocal.com/docs/paraguay", "source_type": "provider_docs", "checked": "2026-11-28"}
   ]},
   {"id": "dodo-payments", "name": "Dodo Payments", "website": "https://dodopayments.com", "roles": ["gateway", "mor"], "coverage": []},
+  {"id": "dukpay", "name": "Dukpay", "website": "https://dukpay.com", "roles": ["psp", "aggregator"], "coverage": []},
   {"id": "ebanx", "name": "EBANX", "website": "https://www.ebanx.com", "roles": ["psp", "payfac", "aggregator"], "coverage": []},
   {"id": "fastspring", "name": "FastSpring", "website": "https://fastspring.com", "roles": ["mor"], "coverage": []},
   {"id": "fiserv", "name": "Fiserv", "website": "https://www.fiserv.com", "roles": ["psp", "acquirer", "payfac"], "coverage": []},
