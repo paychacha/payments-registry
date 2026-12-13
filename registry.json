@@ -2,9 +2,9 @@
  "schema_version": 1,
  "source": "https://github.com/paychacha/payments-registry",
  "license": "CC-BY-4.0",
- "commit": "d94fafbce3fcc61773842613a41f021fa843ef8b",
- "updated": "2026-12-09",
- "counts": {"methods": 729, "providers": 58, "coverage": 1363},
+ "commit": "456d2555146d391724391e2bf4b47ed98c2c6f20",
+ "updated": "2026-12-13",
+ "counts": {"methods": 729, "providers": 59, "coverage": 1363},
  "moved": {"methods": {}, "providers": {}},
  "methods": [
   {"id": "1voucher", "name": "1voucher", "type": "prepaid_voucher", "countries": ["ZA"], "currencies": ["ZAR"]},
@@ -2164,6 +2164,7 @@
    {"method": "younitedpay", "source": "https://stripe.com/docs/payments/payment-methods/custom-payment-methods", "source_type": "provider_docs", "checked": "2026-11-28"},
    {"method": "zip", "countries": ["AU", "US"], "currencies": ["AUD", "USD"], "source": "https://docs.stripe.com/payments/zip", "source_type": "provider_docs", "checked": "2026-11-28"}
   ]},
+  {"id": "subotiz", "name": "Subotiz", "website": "https://www.subotiz.com", "roles": ["gateway", "mor"], "coverage": []},
   {"id": "useepay", "name": "UseePay", "website": "https://www.useepay.com", "roles": ["psp", "acquirer", "aggregator"], "coverage": []},
   {"id": "waffo", "name": "Waffo", "website": "https://waffo.com", "roles": ["psp", "mor"], "coverage": []},
   {"id": "worldline", "name": "Worldline", "website": "https://worldline.com", "roles": ["psp", "acquirer", "gateway", "payfac"], "coverage": []},
